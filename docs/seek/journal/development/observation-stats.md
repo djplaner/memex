@@ -10,6 +10,8 @@ tags:
 
     Generating observation stats for life lists. 
 
+    - iNaturalist "cooked" stats not working yet for observation markdowns
+    - Currently both iNaturalist.py and eBird.py implement functions to write species and observation files, need to merge these and move into observations.py - i.e. be common
     - iNaturalist observations need a "date" field to maintain consistency across sources
     - enable updating of observations
 

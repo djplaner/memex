@@ -91,6 +91,34 @@ def mergeEBirdAndINatObservations(eBirdBirds, iNatBirds):
 
     return birdObservations
 
+def generateStatsMarkdown( lifeListStats ):
+    """
+    Given a dict with stats (see following) return a Markdown string 
+     {
+            numObservations: <count>,
+            numSpecies: <count>,
+            firstObservation: <date-str>????,
+            lastObservation: <date-str>
+    }
+
+    """
+
+    # check for 0 observations
+    if lifeListStats["numObservations"]==0:
+        return """No observations to date."""
+
+    # generate statistics
+    markdown = f"""| Statistic | Value |
+| --- | --- |
+| # Species / # Observations | {lifeListStats["numSpecies"]} / {lifeListStats["numObservations"]} ({round( lifeListStats["numObservations"]/lifeListStats["numSpecies"], 1)} observations/species) |
+| First observation | {lifeListStats["firstDate"]} |
+| Last observation | {lifeListStats["lastDate"]}  |
+"""
+
+    return markdown
+
+    
+
 def replaceListForLifeLists():
     """
     Generate the life lists for all of the LIFE_LIST_PATHS 
@@ -106,13 +134,13 @@ def replaceListForLifeLists():
     for species in LIFE_LIST_DETAILS.keys():
         ##-- generate markdown for life list for <species>
         observations = filterObservations( bubbles, { "observation-type": species } )
+        input(f" # {species} observations = {len(observations)} >>")
         ## TODO generate new linkDefs and add them to the bubble linkDefs
         # - displayObservationsIndex will return a tuple [ markdown, linkDefs]
         # - linkDefs will need to be merged into existing linkDefs for the bubble
         [ lifeListMarkdown, lifeListLinkDefs ] = displayObservationsIndex( observations, { 'observation-type': species} )
         lifeListStats = generateLifeListStats( observations )
-#        pprint(lifeListStats)
-#        input( " replaceListForLifeLists >> ")
+        observationMd = generateStatsMarkdown( lifeListStats )
 
         ##-- update the life list file by replacing the life list markdown
         lifeListBubble = bubbles.get_bubbles_by_frontmatter( { "title": LIFE_LIST_DETAILS[species]['title'] } )
@@ -126,11 +154,7 @@ def replaceListForLifeLists():
 
         observationContent = f"""<!-- observations() -->
 
-| Statistic | Value |
-| --- | --- |
-| # Species / # Observations | {lifeListStats["numSpecies"]} / {lifeListStats["numObservations"]} ({round( lifeListStats["numObservations"]/lifeListStats["numSpecies"], 1)} observations/species) |
-| First observation | {lifeListStats["firstDate"]} |
-| Last observation | {lifeListStats["lastDate"]}  |
+{observationMd}
 
 {lifeListMarkdown}
 
@@ -153,10 +177,9 @@ def replaceListForLifeLists():
 if __name__ == "__main__":
 
     # import eBird observations and generate any new observations and species pages required
-    eBirdObs = importeBird()
+    importeBird()
     # import iNaturalist observations and generate any new observations and species pages required
-    iNatObs = importiNaturalist()
-    iNatObs = importiNaturalist()
+    importiNaturalist()
 
     # update the list list files based on bubble contents 
     #   ignore data imported from CSV files, rely just on bubble contents

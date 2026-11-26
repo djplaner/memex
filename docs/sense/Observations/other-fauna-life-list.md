@@ -43,6 +43,7 @@ I currently have three life lists: [[plant-life-list]], [[bird-life-list]] and [
 | Last observation | 07:14 PM Friday, 28 November 2025  |
 
 
+
 | Common Name | Scientific Name | Observations |
 | --- | --- | --- |  
 | [[arthropods]] | Arthropoda | 10:47 AM Saturday, 31 January 2026<br /> | 
@@ -61,6 +62,8 @@ I currently have three life lists: [[plant-life-list]], [[bird-life-list]] and [
 | [[white-antennae-wasp-moth]] | Amata nigriceps | 08:40 AM Friday, 28 November 2025<br /> | 
 
 <!-- /observations -->
+
+
 
 
 

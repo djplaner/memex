@@ -45,6 +45,7 @@ I currently have three life lists: [[plant-life-list]], [[bird-life-list]] and [
 | Last observation | 2025-07-23  |
 
 
+
 | Common Name | Scientific Name | Observations |
 | --- | --- | --- |  
 | [[australasian-figbird]] | Sphecotheres vieilloti | Friday, 06 September 2024<br />Friday, 06 September 2024<br />Saturday, 17 August 2024<br /> | 
@@ -107,6 +108,9 @@ I currently have three life lists: [[plant-life-list]], [[bird-life-list]] and [
 | [[yellowhammer]] | Emberiza citrinella | Wednesday, 23 July 2025<br />Wednesday, 23 July 2025<br /> | 
 
 <!-- /observations -->
+
+
+
 
 
 
