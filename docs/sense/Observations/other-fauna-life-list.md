@@ -38,7 +38,7 @@ I currently have three life lists: [[plant-life-list]], [[bird-life-list]] and [
 
 | Statistic | Value |
 | --- | --- |
-| # Species / # Observations | 14 / 15 (1.1 observations/species) |
+| # Species / # Observations | 14 / 16 (1.1 observations/species) |
 | First observation | 10:47 AM Saturday, 31 January 2026 |
 | Last observation | 07:14 PM Friday, 28 November 2025  |
 
@@ -46,7 +46,7 @@ I currently have three life lists: [[plant-life-list]], [[bird-life-list]] and [
 
 | Common Name | Scientific Name | Observations |
 | --- | --- | --- |  
-| [[arthropods]] | Arthropoda | 10:47 AM Saturday, 31 January 2026<br /> | 
+| [[arthropods]] | Arthropoda | 10:47 AM Saturday, 31 January 2026<br />10:47 AM Saturday, 31 January 2026<br /> | 
 | [[australian-paper-wasp]] | Polistes humilis | 08:45 AM Sunday, 25 January 2026<br /> | 
 | [[australian-water-dragon]] | Intellagama lesueurii | 08:53 AM Wednesday, 26 November 2025<br />10:12 AM Wednesday, 25 February 2026<br /> | 
 | [[clanger]] | Psaltoda claripennis | 10:46 AM Tuesday, 06 January 2026<br /> | 
@@ -62,6 +62,11 @@ I currently have three life lists: [[plant-life-list]], [[bird-life-list]] and [
 | [[white-antennae-wasp-moth]] | Amata nigriceps | 08:40 AM Friday, 28 November 2025<br /> | 
 
 <!-- /observations -->
+
+
+
+
+
 
 
 

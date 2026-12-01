@@ -134,7 +134,7 @@ def replaceListForLifeLists():
     for species in LIFE_LIST_DETAILS.keys():
         ##-- generate markdown for life list for <species>
         observations = filterObservations( bubbles, { "observation-type": species } )
-        input(f" # {species} observations = {len(observations)} >>")
+#        input(f" # {species} observations = {len(observations)} >>")
         ## TODO generate new linkDefs and add them to the bubble linkDefs
         # - displayObservationsIndex will return a tuple [ markdown, linkDefs]
         # - linkDefs will need to be merged into existing linkDefs for the bubble
