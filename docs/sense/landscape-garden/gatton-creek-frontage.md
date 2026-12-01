@@ -4,6 +4,7 @@ tags:
 - region
 title: Gatton creek frontage
 type: zone
+image: https://djon.es/assets/memex/sense/landscape-garden/animals/australian-water-dragon.jpeg
 ---
 About a half-acre of largely ignored [eucalypt woodland](https://www.qld.gov.au/environment/plants-animals/habitats/habitat/eucalypt-woodlands) running between the main driveway and Gatton Creek. An ad hoc small collection of scrub trees in a largely grassy area spread between some "suburban" shrubs and the slowly encroaching lantana, madeira vine and other weeds climbing up the creek bank.
 

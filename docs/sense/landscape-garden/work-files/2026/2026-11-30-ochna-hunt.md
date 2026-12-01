@@ -15,7 +15,7 @@ That time of year and the [[ochna-serrulata]] are flowering. A couple of obvious
 Thankfully it was right on the edge of the agave with only a few small agave (and a bit of [[megathyrsus-maximus]]) to pull out before going cut-stump on the ochna.
 
 <figure markdown>
-![Just the agave left](https://djon.es/assets/memex/sense/landscape-garden/work-history/2026/ochna-before.jpeg)
+![Just the agave left](https://djon.es/assets/memex/sense/landscape-garden/work-history/2026/ochna-after.jpeg)
 <caption>Just the agave left</caption>
 </figure>
 
