@@ -3,6 +3,9 @@ tags: gardens, sense, landscape
 title: Wood duck meadows
 type: note
 image: https://djon.es/assets/memex/sense/landscape-garden/images/wood-duck-meadows-2013.jpeg
+image_type: image/jpeg
+image_width: 1280
+image_height: 960
 description: Overview of our home (Wood Duck Meadows) including location, zones, plant selection and measurement tools.
 ---
 

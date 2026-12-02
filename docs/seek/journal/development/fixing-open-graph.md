@@ -6,13 +6,20 @@ tags:
 - open-graph
 ---
 
-!!! note "Current status - early exploration"
+!!! note "Current status - Fixed"
 
-    Still refining the causes of the problem
+    Likely caused either by 
+    
+    1. Upgraded MkDocs + my fragile prior solution
+    2. An incomplete prior solution
+
+    Fixed by adding mkdocs "templatey" stuff to `main.html`
+    
+
 
 ## Problem
 
-Had thought that [[open-graph-per-page]] was basically working. Recent testing (via [test sites](https://www.opengraph.xyz/)) suggests otherwise.
+Had thought that [[open-graph-per-page]] was basically working. Recent testing (via [test sites](https://leerob.com/og)) suggests otherwise.
 
 ## Identifying causes
 
@@ -32,6 +39,23 @@ Had thought that [[open-graph-per-page]] was basically working. Recent testing (
  - [x] Modify `overrides/main.html` to follow **Working**
 
  Solution is to adopt the MkDocs macro suggestion for `main.html`, but will need some tweaking based on local implementation choices - i.e. to support page level image provision.
+
+ ## Follow up work
+
+ While we have a working version of [[open-graph-per-page]], there are areas for improvement.
+
+ - Providing page specific image dimensions and mime-type
+ - Any additional recommended meta tags
+
+    - [this site](https://orcascan.com/tools/open-graph-validator) suggests the `og:logo` property
+    - another identifies limitations that can't be fixed by coding, but only by practice
+        - incorrect aspect ratio due to choice of image
+        - description is too short
+
+- Fixing other implementation details
+
+    - [ ] Allow page specific descriptions (currently only site description)
+    - [x] Specify site wide image details in `mkdocs.yml`
 
 
 

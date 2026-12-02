@@ -150,6 +150,10 @@ extra:
     title: "David's Memex"
     description: "David's personal knowledge management garden"
     image: https://djon.es/assets/memex/assets/memex-ficus-small.jpeg
+    image_type: content="image/jpeg" 
+    image_width: 1280
+    image_height: 742
+
 
 
 nav:

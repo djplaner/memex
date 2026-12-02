@@ -5,6 +5,10 @@ tags:
 title: Gatton creek frontage
 type: zone
 image: https://djon.es/assets/memex/sense/landscape-garden/animals/australian-water-dragon.jpeg
+image_type: image/jpeg
+image_width: 1280
+image_height: 960
+description: Info and history of work performed on the Gatton Creek frontage section of Wood Duck Meadows
 ---
 About a half-acre of largely ignored [eucalypt woodland](https://www.qld.gov.au/environment/plants-animals/habitats/habitat/eucalypt-woodlands) running between the main driveway and Gatton Creek. An ad hoc small collection of scrub trees in a largely grassy area spread between some "suburban" shrubs and the slowly encroaching lantana, madeira vine and other weeds climbing up the creek bank.
 

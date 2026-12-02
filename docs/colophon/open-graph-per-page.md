@@ -7,11 +7,35 @@ tags:
     - pkm
 ---
 
+!!! info "Current status"
+
+    Working.
+
+
+## Status and operation
+
+All work is done via `mkdocs` templates (see `overrides/main.html`) and configuration. By default all pages will use `mkdocs.yml` configuration for 
+
+- `title`
+- `description`
+- image URL, type, width/height (`extras::open_graph`)
+
+But can be overridden on a page specific level by frontmatter
+
+- `title` - textual title
+- `description` - textual description
+- `image` - URL for image
+- `image_type` - mime type for image
+- `image_width` and `image_height` - image dimensions
+
+
+## Background
+
 [Open Graph](https://ogp.me) is a protocol that enables any web page to become a rich object in a social graph. Implement method to create a 
 
 - [x] default open graph set up for the site
 - [x] allow page specific open graph metadata to be added
-- [ ] auto-generate custom images (e.g. [dev.to example](https://dev.to/francozanardi/fast-declarative-open-graph-image-generation-in-python-4nd3))
+- [ ] auto-generate custom images (e.g. [dev.to example](https://dev.to/francozanardi/fast-declarative-open-graph-image-generation-in-python-4nd3)) __unlikely__
 
 
 ## Open Graph basics
