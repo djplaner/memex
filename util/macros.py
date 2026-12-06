@@ -22,14 +22,20 @@ bubbles = corpus()
 
 
 
-def filterWorkHistory(region=""):
+def filterWorkHistory(bubbleType=""):
     """
     Retrieve the work history for a given region and convert the list of bubbles into a dict of dicts ordered on month and day.
     """
+
+    #-- can't have empty region
+    if bubbleType=="":
+        return {}
+
     #-- get a list of work-history bubbles
-    regionWorkHistory = bubbles.get_bubble_by_type("work-history")
+    #regionWorkHistory = bubbles.get_bubble_by_type("work-history")
+    bubbleCollection = bubbles.get_bubble_by_type(bubbleType)
     #-- filter by region, if region "" don't filter
-    if region:
+    """if region:
         workHistory = []
         for bubble in regionWorkHistory:
             yaml = bubble.get('yaml', {})
@@ -42,10 +48,12 @@ def filterWorkHistory(region=""):
                     workHistory.append(bubble)
             elif region == "wood-duck-meadows" or bubbleRegion == region:
                 workHistory.append(bubble)
+    """
 
+    # TODO, workHistory was used in the loop below. it's explicitly a list. What is bubbleCollection
     #-- convert the list of bubbles into a dict of dicts ordered on month and day.
     history = {}
-    for bubble in workHistory:
+    for bubble in bubbleCollection:
         yaml = bubble.get('yaml', "")
         if not yaml:
             continue
@@ -84,6 +92,8 @@ def getWorkHistory(region=""):
 
     #-- Extract the work history bubbles for the given region
     history = filterWorkHistory(region)
+
+    ## TODO this is a very specific view, based on dates, need options
 
     content = ""
 

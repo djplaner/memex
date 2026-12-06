@@ -2,7 +2,7 @@
 title: Exploring the back corner
 date: 02-08-2025
 region: back-corner
-type: work-history
+type: work-back-corner
 template: work-history.html
 ---
 

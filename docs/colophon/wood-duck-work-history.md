@@ -8,6 +8,10 @@ tags:
 - computational-components
 ---
 
+!!! info "Current status - being used with adopting broadening (5 Dec 2026)"
+
+    In use since late 2024. Now being examined for exaptation into [[travel-history]]
+
 
 A [[computational-components]] (example of [[gather-weave-augment]]) which takes individual records of work on [[wood-duck-meadows]] into region specific lists. For example, see [[gatton-creek-frontage|Gatton Creek frontage's work history]]
 

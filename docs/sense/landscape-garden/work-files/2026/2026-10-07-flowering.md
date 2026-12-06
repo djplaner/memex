@@ -1,6 +1,6 @@
 ---
 title: Silky oaks are flowering
-type: work-history
+type: work-back-corner
 region: back-corner
 date: 07-10-2026
 ---

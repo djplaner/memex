@@ -11,7 +11,7 @@ image_height: 960
 description: Info and history of work performed on the Gatton Creek frontage section of Wood Duck Meadows
 ---
 
-Gatton Creek is one of the two creeks that border [[wood-duck-meadows]] on the northern edge. There's on-going confusion amongst various mapping applications about which is which. We've chosen to use Google Maps' designation which has Gatton Creek bordering the western most quarter of the northern border before flowing into Rocky Creek (essentially where the [[roundabout]] starts) which continues along the rest of the boundary and is bordered by the [[rocky-creek-frontage]]). 
+Gatton Creek is one of the two creeks on the northern border of [[wood-duck-meadows]]. There's on-going confusion amongst various mapping applications about which is which. We've chosen to use Google Maps' designation which has Gatton Creek bordering the western most quarter of the northern border before flowing into Rocky Creek (essentially where the [[roundabout]] starts) which continues along the rest of the boundary and is bordered by (obviously) the [[rocky-creek-frontage]]). 
 
 The Gatton Creek frontage is about a half-acre of historically largely ignored [eucalypt woodland](https://www.qld.gov.au/environment/plants-animals/habitats/habitat/eucalypt-woodlands) running between the main driveway and Gatton Creek. It has contained an ad hoc small collection of trees (which we're slowly identifying) in a largely grassy area spread between some "suburban" shrubs and the slowly encroaching lantana, madeira vine and other weeds emerging from the creek.
 

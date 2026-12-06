@@ -1,0 +1,11 @@
+---
+title: NZ 2026 - Travel diary
+type: note
+tags:
+- "new zealand"
+- travel
+---
+
+And we're off to New Zealand for the second time in two years. Again due to the Whitbread-Edwards family. This time the wedding of their youngest son. A 5 day trip to Auckland with a side visit to Otorohanga.
+
+{{ workHistory('nz-2026') }}
