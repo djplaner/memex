@@ -1,6 +1,6 @@
 ---
 title: Clearing progress
-type: work-history
+type: work-rocky-creek-frontage
 region: rocky-creek-frontage
 date: 02-10-2026
 ---

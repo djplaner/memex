@@ -5,11 +5,12 @@ tags:
 - development
 ---
 
-!!! info "Current status - under development (5 Dec 2026) "
+!!! info "Current status - operational"
 
-    Initial modification of `work-history` to any specific bubble type commenced
+    Moved to bubbleCollection working
 
-    **TODO** Allow different views, migrate work history
+    
+
 
 ## Purpose
 

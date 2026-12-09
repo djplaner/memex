@@ -1,6 +1,6 @@
 ---
 title: Initial preparation for the Island bridge
-type: work-history
+type: work-island-bridge
 region: island-bridge
 date: 14-02-2026
 ---

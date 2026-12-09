@@ -1,6 +1,6 @@
 ---
 title: Post-rain weeding - on the island (part 1)
-type: work-history
+type: work-the-island
 region: the-island
 date: 31-10-2026
 ---

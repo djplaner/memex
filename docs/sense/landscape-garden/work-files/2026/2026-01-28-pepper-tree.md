@@ -1,7 +1,7 @@
 ---
 title: "~Four pepper trees down"
 date: 28-01-2026
-type: work-history
+type: work-gatton-creek-frontage
 region: gatton-creek-frontage
 ---
 

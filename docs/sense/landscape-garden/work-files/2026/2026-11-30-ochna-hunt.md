@@ -1,6 +1,6 @@
 ---
 title: Ochna hunt
-type: work-history
+type: work-gatton-creek-frontage
 region: gatton-creek-frontage
 date: 30-11-2026
 ---

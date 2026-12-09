@@ -1,6 +1,6 @@
 ---
 title: "Weeding the (southern) dam bank"
-type: work-history
+type: work-the-dam
 region: the-dam
 date: 14-02-2026
 ---

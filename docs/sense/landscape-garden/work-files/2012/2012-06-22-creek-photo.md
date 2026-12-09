@@ -1,6 +1,6 @@
 ---
 title: Early creek photo
-type: work-history
+type: work-rocky-creek-frontage
 region: rocky-creek-frontage
 date: 22-06-2012
 ---

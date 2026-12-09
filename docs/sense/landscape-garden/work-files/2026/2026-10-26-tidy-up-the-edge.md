@@ -1,6 +1,6 @@
 ---
 title: Tidying up the boundary
-type: work-history
+type: work-bunker
 region: bunker
 date: 26-10-2026
 ---

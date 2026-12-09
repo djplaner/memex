@@ -1,6 +1,6 @@
 ---
 title: Cleaning up the "little island"
-type: work-history
+type: work-rocky-creek-frontage
 region: rocky-creek-frontage
 date: 18-07-2026
 image: "https://djon.es/assets/memex/sense/landscape-garden/work-history/2026/little-island-before.jpeg"

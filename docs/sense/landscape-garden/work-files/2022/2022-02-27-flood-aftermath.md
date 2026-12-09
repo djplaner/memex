@@ -1,6 +1,6 @@
 ---
 title: Flood aftermath
-type: work-history
+type: work-rocky-creek-frontage
 region: rocky-creek-frontage
 date: 27-02-2022
 ---

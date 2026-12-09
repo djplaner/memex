@@ -1,6 +1,6 @@
 ---
 title: Early progress on clearing the Rocky Creek section
-type: work-history
+type: work-rocky-creek-frontage
 region: rocky-creek-frontage
 date: 18-03-2026
 ---

@@ -1,6 +1,6 @@
 ---
 title: Path breaking
-type: work-history
+type: work-gatton-creek-frontage
 region: gatton-creek-frontage
 date: 22-09-2026
 ---

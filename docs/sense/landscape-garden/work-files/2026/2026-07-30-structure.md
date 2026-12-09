@@ -1,6 +1,6 @@
 ---
 title: Adding some 'structure' to the horse paddock
-type: work-history
+type: work-horse-paddock
 region: horse-paddock
 date: 30-07-2026
 image: "https://djon.es/assets/memex/sense/landscape-garden/work-history/2026/structure.jpeg"

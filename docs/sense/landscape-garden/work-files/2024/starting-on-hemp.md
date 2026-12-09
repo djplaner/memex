@@ -2,7 +2,7 @@
 title: Starting on the Mauritius hemp
 region: the-island
 date: 08-09-2024
-type: work-history
+type: work-the-island
 template: work-history.html
 ---
 

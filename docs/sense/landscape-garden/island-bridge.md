@@ -20,7 +20,7 @@ Initial design features, include:
 - Pack the rocks with the local clay soil dug out of the foundation.
 - Perhaps top with soil to provide the walking path.
 
-{{ workHistory( "island-bridge" ) }}
+{{ bubbleCollection( "work-island-bridge" ) }}
 
 
 

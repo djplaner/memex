@@ -1,6 +1,6 @@
 ---
 title: Rocky creek rain
-type: work-history
+type: work-rocky-creek-frontage
 region: rocky-creek-frontage
 date: 23-10-2026
 ---

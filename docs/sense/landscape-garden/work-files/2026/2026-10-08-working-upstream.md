@@ -1,6 +1,6 @@
 ---
 title: Working upstream
-type: work-history
+type: work-gatton-creek-frontage
 region: gatton-creek-frontage
 date: 08-10-2026
 ---

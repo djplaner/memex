@@ -34,7 +34,7 @@ The Gatton Creek frontage is about a half-acre of historically largely ignored [
 
 ## History 
 
-{{ workHistory('gatton-creek-frontage') }}
+{{ bubbleCollection('work-gatton-creek-frontage') }}
 
 
 

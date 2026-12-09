@@ -1,6 +1,6 @@
 ---
 title: Dam starting to fill
-type: work-history
+type: work-the-dam
 region: the-dam
 date: 23-10-2026
 ---

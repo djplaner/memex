@@ -1,6 +1,6 @@
 ---
 title: Clearing out the bank zones
-type: work-history
+type: work-gatton-creek-frontage
 region: gatton-creek-frontage
 date: 03-10-2026
 ---

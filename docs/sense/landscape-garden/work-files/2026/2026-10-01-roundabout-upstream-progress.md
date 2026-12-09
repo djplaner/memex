@@ -1,6 +1,6 @@
 ---
 title: Clearing progress
-type: work-history
+type: work-roundabout
 region: roundabout
 date: 01-10-2026
 ---

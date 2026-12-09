@@ -1,6 +1,6 @@
 ---
 title: Asparagus etc removal
-type: work-history
+type: work-rocky-creek-frontage
 region: rocky-creek-frontage
 date: 11-01-2026
 --- 

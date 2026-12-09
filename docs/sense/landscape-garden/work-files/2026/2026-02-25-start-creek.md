@@ -1,6 +1,6 @@
 ---
 title: Getting started on riparian restoration
-type: work-history
+type: work-roundabout
 region: roundabout
 date: 25-02-2026
 ---

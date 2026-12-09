@@ -1,6 +1,6 @@
 ---
 title: Post-rain weeding - an early start
-type: work-history
+type: work-rocky-creek-frontage
 region: rocky-creek-frontage
 date: 31-10-2026
 ---

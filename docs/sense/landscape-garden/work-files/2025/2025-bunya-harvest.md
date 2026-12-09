@@ -1,6 +1,6 @@
 ---
 title: The island's 2025 bunya harvest
-type: work-history
+type: work-the-island
 date: 20-01-2025
 template: work-history.html
 region: the-island

@@ -1,6 +1,6 @@
 ---
 title: Bed clearing
-type: work-history
+type: work-roundabout
 region: roundabout
 date: 20-01-2026
 ---

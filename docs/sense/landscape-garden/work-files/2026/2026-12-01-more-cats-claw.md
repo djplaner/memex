@@ -1,6 +1,6 @@
 ---
 title: More cats claw
-type: work-history
+type: work-gatton-creek-frontage
 region: gatton-creek-frontage
 date: 01-12-2026
 ---

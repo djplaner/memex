@@ -22,9 +22,12 @@ bubbles = corpus()
 
 
 
-def filterWorkHistory(bubbleType=""):
+def retrieveBubbleCollection(bubbleType=""):
     """
-    Retrieve the work history for a given region and convert the list of bubbles into a dict of dicts ordered on month and day.
+    Retrieve a collection (list) of bubbles matching the bubbleType
+
+    TODO
+    - move to some sort of factory model to support different types, no assumption of types
     """
 
     #-- can't have empty region
@@ -74,39 +77,91 @@ def filterWorkHistory(bubbleType=""):
 
     return history
 
-def getWorkHistory(region=""):
+def getBubbleCollection(region="", view="workHistory"):
     """
-    Generate a string showing the work history for a region. The default region "" is for all regions
+    Generate a string showing a collection of bubbles of the same type. There may be different views for different collections.
+    
+    Views used
+    - workHistory - a date based display
+    - random collection - no dates
 
-    For a single region show work history in reverse chronological order, structured as a collection of headings for year, month, and day
-
-    ### Year
-
-    #### Month
-
-    ##### Day
-
-    [Region] <if multiple regions>
+    TODO
+    - move display generation into a view (factory) class and associated objects
 
     """
 
     #-- Extract the work history bubbles for the given region
-    history = filterWorkHistory(region)
+    collection = retrieveBubbleCollection(region)
 
     ## TODO this is a very specific view, based on dates, need options
 
+    if view=="workHistory":
+        return generateWorkHistory( collection)
+    else:
+        return generateReverseOrder( collection, False )
+
+def generateReverseOrder( collection, order=True ):
+    """ 
+    Return a string that shows collections in reverse date order unless order is False.
+    No additional scaffolding
+    """
+
     content = ""
 
-    for year in sorted(history.keys(), reverse=True):
+    for year in sorted(collection.keys(), reverse=order):
+        for month in sorted(collection[year].keys(), reverse=order):
+
+            for day in sorted(collection[year][month].keys(), reverse=order):
+                bubble = collection[year][month][day]
+                yaml = bubble.get('yaml', {})
+                title = ""
+                dateStr = ""
+                if yaml:
+                    title = yaml.get('title', "")
+                    dateStr = yaml.get('date', "")
+                    if dateStr:
+                        date = datetime.datetime.strptime(dateStr, "%d-%m-%Y")
+                        ## dateStr == "<date> <Month> <Year>"
+                        dateStr = f'**{date.strftime("%d %B %Y")}** - '
+
+                content += f"## {title}\n\n"
+
+#                content += f"{dateStr}{title}\n\n"
+                ## - show content
+                content += f"{bubble['content']}\n\n"
+
+    if content == "":
+        print(f"--------No information available. -- region '{collection}' --------")
+        print(sorted(collection.keys(), reverse=True))
+        print("------------")
+        content = "No information available."
+
+    return content
+
+
+def generateWorkHistory( collection ):
+    """
+    Show collection from most recent down, gathered into sections based on relevant year and month
+
+    ## Year
+
+    ### Month
+
+    {bubble}
+    """
+
+    content = ""
+
+    for year in sorted(collection.keys(), reverse=True):
         content += f"### {year}\n\n"
 
-        for month in sorted(history[year].keys(), reverse=True):
+        for month in sorted(collection[year].keys(), reverse=True):
             #-- convert numeric month into month name
             month_name = datetime.date(year, month, 1).strftime("%B")
             content += f"#### {month_name}, {year}\n"
 
-            for day in sorted(history[year][month].keys(), reverse=True):
-                bubble = history[year][month][day]
+            for day in sorted(collection[year][month].keys(), reverse=True):
+                bubble = collection[year][month][day]
                 yaml = bubble.get('yaml', {})
                 title = ""
                 dateStr = ""
@@ -123,8 +178,8 @@ def getWorkHistory(region=""):
                 content += f"{bubble['content']}\n\n"
 
     if content == "":
-        print(f"--------No work history available. -- region '{region}' --------")
-        print(sorted(history.keys(), reverse=True))
+        print(f"--------No work history available. -- region '{collection}' --------")
+        print(sorted(collection.keys(), reverse=True))
         print("------------")
         content = "No work history available."
 
@@ -361,11 +416,11 @@ def define_env(env):
     """
 
     @env.macro
-    def workHistory( region: str = "" ):
+    def bubbleCollection( region: str = "", view: str = "workHistory" ):
         """
         Get the work history for a specific region.
         """
-        return getWorkHistory( region )
+        return getBubbleCollection( region, view )
 
     @env.macro
     def recentChanges( numChanges : int = 5 ):

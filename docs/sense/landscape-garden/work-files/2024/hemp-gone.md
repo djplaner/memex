@@ -2,7 +2,7 @@
 title: Mauritius hemp removed
 region: the-island
 date: 30-09-2024
-type: work-history
+type: work-the-island
 template: work-history.html
 ---
 
