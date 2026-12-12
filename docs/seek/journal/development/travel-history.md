@@ -7,7 +7,7 @@ tags:
 
 !!! info "Current status - operational"
 
-    Moved to bubbleCollection working
+    Moved to `bubbleCollection` as more generic solution
 
     
 

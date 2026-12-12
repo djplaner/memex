@@ -1,6 +1,7 @@
 ---
 title: NZ 2026 - Travel diary
 type: note
+description: Notes and photos of a December 2026 trip to New Zealand (Auckland and Otorohanga) for Rina and Simon's wedding.
 tags:
 - "new zealand"
 - travel

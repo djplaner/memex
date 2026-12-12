@@ -1,5 +1,5 @@
 ---
-title: Wood duck work history
+title: Bubble collection (was Wood duck work history)
 type: note
 description: Computational component to enable regions to display a work history based on individual work records.
 tags:
@@ -8,9 +8,18 @@ tags:
 - computational-components
 ---
 
-!!! info "Current status - being used with adopting broadening (5 Dec 2026)"
+!!! info "Current status - early Dec 2026 - broadened into bubbleCollection"
 
-    In use since late 2024. Now being examined for exaptation into [[travel-history]]
+    In use since late 2024. Originally was Wood Duck work history to track daily activities around [[wood-duck-meadows]]. Through exaptation the macro became `bubbleCollection` to enable reuse with [[travel-history]]
+
+
+??? info "Current usage"
+
+    Macro for work history pages is
+
+        `{{ bubbleCollection('work-back-corner') }}`
+
+    for travel
 
 
 A [[computational-components]] (example of [[gather-weave-augment]]) which takes individual records of work on [[wood-duck-meadows]] into region specific lists. For example, see [[gatton-creek-frontage|Gatton Creek frontage's work history]]
