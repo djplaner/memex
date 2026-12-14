@@ -35,9 +35,9 @@ Broad current plan is to do
 
 ### Itineraries
 
-Nearing final [[india-itinerary]]
+Nearing final [[india-2027-itinerary]]
 
-### New Delhi
+## New Delhi
 
 2 nights in New Dehli, pm arrival, next day sightseeing, next day flying to Jaisalmer via Indigo
 
@@ -59,24 +59,43 @@ Flights: DEL to Jaisalmer
 - Air India ~$200: 13:30-15:00 or 8:30-10:00
 - IndiGo ~$200 12:35-14:20
 
-#### Jaisalmer
+## Jaisalmer 
+
+Current thinking (maybe)
+
+- 14:55 arrival at Jaisalmer aiport (flight from Delhi)
+- 14th Jan - desert camp,
+- 15th in town
+
 
 - [10 reasons to visit Rajasthan](https://www.adventureworld.com/blog/10-reasons-why-you-should-visit-rajasthan/)
 
-Accommodation
+Accommodation in Jaisalmer
 
-- [Wanderlust guest house](https://the-wanderlust-guest-house.hotels-rajasthan.com/en/)
+- [Desert Haveli](https://www.jaisalmerdeserthaveli.in) cheap and cheerful, in the fort, highly rated **my choice** 
+
+  Question about vegan food provision. Possibility of staying two nights and just doing a desert trip through them.
+
+- [Wanderlust guest house](https://the-wanderlust-guest-house.hotels-rajasthan.com/en/) _no rooms available_
 - [Hotel Garhjaisal](https://www.hotelgarhjaisal.com) inside the fort, highly rated
-      Can organise desert tour, overnight etc.
+      Can organise desert tour, overnight etc. _no rooms available_
+- [AirBnb list](https://www.airbnb.com.au/s/Jaisalmer--Rajasthan--India/homes?place_id=ChIJazkbqii8RzkR427WYNab7_U&refinement_paths%5B%5D=%2Fhomes&acp_id=696b3dbf-44af-4ad8-a27b-e07f9aaeb2a5&date_picker_type=calendar&checkin=2027-01-15&checkout=2027-01-16&adults=2&search_type=autocomplete_click)
+  - [Homestay - $113](https://www.airbnb.com.au/rooms/15227362?adults=2&check_in=2027-01-15&check_out=2027-01-16&search_mode=regular_search&source_impression_id=p3_1797220825_P3i7Afxxyl2qA7Q1&previous_page_section_name=1001&federated_search_id=d3f202e8-7add-4320-a958-3aba5335da62), [same place, different room](https://www.airbnb.com.au/rooms/15503770?adults=2&check_in=2027-01-15&check_out=2027-01-16&search_mode=regular_search&source_impression_id=p3_d3f202e8-7add-4320-a958-3aba5335da62_7cd99064-b2d3-43c3-9c41-2e6348649867_0_15503770_0&previous_page_section_name=1000&federated_search_id=d3f202e8-7add-4320-a958-3aba5335da62)
 
-Desert experiences appear to be out of Jaisalmer.
 
-- [Damoda desert camp](https://www.damodra.com)
+Desert camps (14th Jan?)
 
-  Highly rated on Trip Advisor. 4.9 with 700+ reviews
+- [AirBnb list](https://www.airbnb.com.au/thar-desert-india/stays/resorts) - most have no reviews on AirBnB 
+- [That desert resort and camp](https://thethardesertresort.com)
+- [Arman desert camp](https://armandesertluxurycampandresort.com)
+- [Damoda desert camp](https://www.damodra.com) - $200 per night **my choice**
+
+  [Highly rated](https://www.tripadvisor.com/Hotel_Review-g297667-d1800169-Reviews-Damodra_Desert_Camp-Jaisalmer_Jaisalmer_District_Rajasthan.html) on Trip Advisor. 4.9 with 700+ reviews
 
 - [Desert experience](https://www.getyourguide.com/en-gb/jaisalmer-l32220/peep-s-billions-of-star-experience-with-non-touristic-safari-t482097/?ranking_uuid=a83e4d10-5de9-4bf0-8064-54cca5ea3604)
 - [A night in the Thar desert](https://www.tripadvisor.com.au/AttractionProductReview-g297667-d19715112-A_Night_in_Thar_Desert_Unforgettable_Luxury_Camel_Safari-Jaisalmer_Jaisalmer_Distr.html)
+
+
 
 Jaisalmer to Jaipur - train main option
 
@@ -85,7 +104,7 @@ Jaisalmer to Jaipur - train main option
 - Swarn Nagari Express - 17:00 to 03:20 **seems the option**
 
 
-#### Jaipur
+## Jaipur
 
 Accommodation
 
@@ -116,7 +135,7 @@ Travel
 - Jaipur to Agra - day [long private car](https://www.viator.com/en-AU/tours/Jaipur/Private-Transfer-From-Jaipur-to-Agra-including-Fatehpur-Sikri/d4627-22327P44)? 4-5 hours
 
 
-### Agra
+## Agra
 
 
 Accommodation (near Taj Mahal)
@@ -124,7 +143,7 @@ Accommodation (near Taj Mahal)
 - [Hotel Taj Resorts](https://www.hoteltajresorts.com)
 
 
-### Bhopal
+## Bhopal
 
 Accommodation
 
@@ -135,7 +154,7 @@ Activities
 - [Rock art](https://www.incredibleindia.gov.in/en/madhya-pradesh/bhopal/exploring-the-rock-art-wonders-of-madhya-pradesh)
 
 
-### Chennai
+## Chennai
 
 Accommodation
 
@@ -167,6 +186,10 @@ Things to do
 
 - [private tour of Mahabalipuram](https://www.tripadvisor.com.au/AttractionProductReview-g304556-d11989824-Mahabalipuram_tour_by_Tourism_Ministry_approved_company-Chennai_Madras_Chennai_Dis.html)
 - [private tour of Mahabalipuram and Pondicherry](https://www.tripadvisor.com.au/AttractionProductReview-g304556-d19494654-Mahabalipuram_Pondicherry_one_day_trip_from_Chennai_with_Lunch-Chennai_Madras_Chen.html)
+
+## Tamil Nadu
+
+- [Kanchipuram](https://www.timbuktutravel.com/experience/explore-the-ancient-city-of-kanchipuram) - ancient city
 
 ### Ooty (hill station)
 
@@ -207,9 +230,49 @@ Accommodation
 Beach resorts
 
 
+## Kerala
+
+As a replacement for Bhopal and days in Tamil Nadu - [Lonely Planet on Kerala](https://www.lonelyplanet.com/destinations/india/kerala) and [their guide to Kerala](https://www.lonelyplanet.com/articles/guide-to-kerala)
+
+Questions
+
+- How long in Kochi (coast) and Munnar (mountains)
+
+### Broad plan
+
+Possible approach
+
+- After Agra, fly Delhi to Kochi (20th or 21st)
+  - DEL-Kochi 15:25-18:35, INR 28,000
+  - May be able to fly Agra to Kochi (via Delhi)
+  - 21st-23rd at seaside resort
+  - 24th travel to Munnar
+  - 24th-27th at Munnar
+  - 27th/28th travel to Chennai
+- Time in a seaside resort
+- Transfer to a hill station (e.g. Munnar)
+- Move onto Chennai to arrive on the 28th
+
+### Links
+
+Down by the coast
+
+- [Kerala backwaters](https://www.lonelyplanet.com/articles/guide-to-kerala-backwaters)
+- [Reds Residence homestay](https://www.redsresidency.in)
+- [Purity resort](https://www.purityresort.com) - $1200 3 nights
+- [Greenpalm homes (homestay)](https://greenpalmhomes.com)
 
 
-### Cricket
+Up in [the mountains](https://www.lonelyplanet.com/destinations/india/tamil-nadu/the-western-ghats)
+
+- [Munnar tourist places](https://www.munnartouristplaces.com)
+- [TripAdvisor list of hotels](https://www.tripadvisor.com.au/Hotels-g8342248-a_sort.POPULARITY-Pallivasal_Munnar_Idukki_District_Kerala-Hotels.html)
+  - [Rose Gardens homestay](https://www.rosegardensmunnar.com) Rs8500 ($141) a night
+  - [Winermere estate](https://windermeremunnar.com) - probably no rooms
+  - [Blackberry nature resort](https://blackberryresorts.com) - only on 26th/27th - $120 a night
+
+
+## Cricket
 
 Games
 
@@ -232,5 +295,5 @@ Options
 
 [//begin]: # "Autogenerated link references for markdown compatibility"
 [india-evisa-experience]: india-evisa-experience "India e-visa experience"
-[india-itinerary]: india-itinerary "India itinerary"
+[india-2027-itinerary]: india-2027-itinerary "India itinerary"
 [//end]: # "Autogenerated link references"
