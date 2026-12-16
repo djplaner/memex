@@ -175,16 +175,6 @@ Possible accommodation
 - [Surya Haveli](https://bookings.suryahaveli.com/?propertyId=7560)
 
 
-Bani Park
-
-- [Spree hotel](https://www.spreehotels.com/spree-hotel-jaipur/) - business hotel, city centre (Bani Park) ~$200 for 3 nights
-
-Near amber fort
-
-- [Umaid Bhawan](https://www.umaidbhawan.com) Hertiage style boutique, less than $300 for two nights
-- [Surya Haveli](https://bookings.suryahaveli.com/?propertyId=7560)
-- [House of Amer](https://houseofamer.com)
-
 Tours
 
 - [Tuk tuk tour Jaipur](https://www.tripadvisor.com/AttractionProductReview-g304555-d13391321-Private_Full_Day_Jaipur_Sightseeing_Tour_By_Tuk_Tuk-Jaipur_Jaipur_District_Rajasth.html)
@@ -194,24 +184,62 @@ Travel
 - [Jaipur to Jaimsala overnight by train](https://awaywiththesteiners.com/overnight-train-jaipur-to-jaisalmer/)
 - Jaipur to Agra - day [long private car](https://www.viator.com/en-AU/tours/Jaipur/Private-Transfer-From-Jaipur-to-Agra-including-Fatehpur-Sikri/d4627-22327P44)? 4-5 hours
 
+### Sights
+
+Resources
+
+- [Lonely planet's Jaipur](https://www.lonelyplanet.com/destinations/india/rajasthan/jaipur)
+- [Anoushka's top 10](https://anoushkaprobyn.com/the-10-best-things-to-do-in-jaipur-india/)
+- [Midnight blue's things to do](https://www.midnightblueelephant.com/things-to-do-in-jaipur/#things)
+- [Tripadvisor](https://www.tripadvisor.com.au/Attractions-g304555-Activities-Jaipur_Jaipur_District_Rajasthan.html)
+
+
+Possibilities (in some sort of order)
+
+- [City palace](https://www.lonelyplanet.com/points-of-interest/city-palace/449391)
+
+  With the [Hawa Mahal](https://www.lonelyplanet.com/points-of-interest/hawa-mahal/449393) around the corner. Perhaps with a visit to the [Tattoo Cafe & Lounge](https://www.tripadvisor.com.au/Restaurant_Review-g304555-d11964339-Reviews-The_Tattoo_Cafe_Lounge-Jaipur_Jaipur_District_Rajasthan.html#REVIEWS)
+
+- [Jantar mantar](https://www.lonelyplanet.com/points-of-interest/jantar-mantar/449397)
+
+- What a movie at [Rajmandir cinema](https://www.rajmandircinema.com)
+
+- Museums - [Albert hall](https://www.lonelyplanet.com/points-of-interest/albert-hall-museum/1147158) or [Amrapali](https://amrapalimuseum.com/)
+
+- [Tour with Shristi](https://www.airbnb.co.in/experiences/4334048)
+- [Hawal mahal, flower market, Krishna temple](https://www.airbnb.co.in/experiences/773304)
+
+
+Questionable possibilities
+
+- Hill top fort (one of three) - [Amber fort](https://www.lonelyplanet.com/points-of-interest/amber-fort/1286368)
+
+  Good for photos/vistas, but perhaps too much like Jaisalmer?? 8Km out of the city. We'd have the time.
+
+- Walk thru bazaars - is shopping our thing??
+- [Elfanjoy](https://www.tripadvisor.com.au/Attraction_Review-g304555-d6212731-Reviews-Elefanjoy-Jaipur_Jaipur_District_Rajasthan.html) - ethical elephant experience
+
+
+
 
 ## Agra
 
+Arrive 19th, leave 21st
 
 Accommodation (near Taj Mahal)
 
-- [Hotel Taj Resorts](https://www.hoteltajresorts.com)
+- [Hotel Grand Imperial](https://www.hotelgrandimperial.com) -  $232 for 2 nights
+
+  Grand old hotel. Booking.com has a special, over 50% off. On a [really good room](https://www.hotelgrandimperial.com/chamber-of-prince.html). Bit more of a distance from the Taj.
+- [Orchid retreat](https://theorchidagra.com) - ~$100 for 2 nights
+
+  20 minute walk to Taj. Well reviewed. Higher than Taj Resorts
+- [Taran Bliss homestay](https://www.booking.com/hotel/in/taran-bliss-home-stay.en-gb.html?aid=304142&label=gen173nr-10CAsobEIVdGFyYW4tYmxpc3MtaG9tZS1zdGF5SDNYBGgPiAEBmAEzuAEHyAEM2AED6AEB-AEBiAIBqAIBuALDn4jZBsACAdICJDcxMTk5M2Y5LWRmOGItNDQ3Yy04MTNjLTRlNDQyMzFhNTQxMtgCAeACAQ&sid=5e4aec580d1e3acc7e268d03bddb2aa0&all_sr_blocks=1313310101_438848914_0_42_0&checkin=2027-01-19&checkout=2027-01-21&dest_id=-2088244&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=1313310101_438848914_0_42_0&hpos=1&matching_block_id=1313310101_438848914_0_42_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1313310101_438848914_0_42_0__408240&srepoch=1797394519&srpvid=32a2990a11f64e92cbf1f21e2463e0a1&type=total&ucfs=1&) - ~$80 for 2 nights
+- [Hotel Taj Resorts](https://www.hoteltajresorts.com) ~$120 for 2 nights
+
+  10 minute walk to Taj Mahal. #26 of 293 Agra hotels on Tripadvisor. Rated 4.2 with 3500+ reviews. Some report bad experiences. Includes a rooftop restaurant that provides glimpses of the Tajs
 
 
-## Bhopal
-
-Accommodation
-
-- [Jehan Numa Retreat](https://www.jehannuma.com/retreat-bhopal/)
-
-Activities
-
-- [Rock art](https://www.incredibleindia.gov.in/en/madhya-pradesh/bhopal/exploring-the-rock-art-wonders-of-madhya-pradesh)
 
 
 ## Chennai
@@ -251,39 +279,6 @@ Things to do
 
 - [Kanchipuram](https://www.timbuktutravel.com/experience/explore-the-ancient-city-of-kanchipuram) - ancient city
 
-### Ooty (hill station) **deprecated**
-
-[Wikitravel Ooty](https://wikitravel.org/wiki/en/index.php?title=Ooty&mobileaction=toggle_view_desktop)
-
-Possible tour packages
-
-- [Quora advice](https://www.quora.com/We-are-planning-a-2-day-tour-to-Ooty-from-Chennai-How-should-we-plan-it)
-- [IRTC](https://www.irctctourism.com/pacakage_description?packageCode=SMR008) 
-- [Chennai tours and travels](https://chennaitourstravels.com/ooty-ss-tour-package.php)
-
-  - 2 overnight trips there and back
-  - 2 nights in Ooty
-- [MakeMyTrip](https://www.makemytrip.com/holidays-india/ooty-packages-from-chennai.html)
-
-  - [Ooty premium vacay](https://holidayz.makemytrip.com/holidays/india/package?depCity=Chennai&dateSearched=31%2F01%2F2027&dest=Ooty&destValue=Ooty&version=3&affiliate=MMT&duration=2_5&hotelChoice=4_4&id=62071&listingClassId=12&depDate=2027-01-31&fromCity=Chennai&variantId=FLIGHT_CAR_74A17B57&searchDate=2027-01-31&pkgType=FIT)
-
-    Flights to near ooty with transfers. - $1200 total
-
-  Getting around
-
-  - [taxi/tour company in Ooty](https://www.bestootytravels.com/tariff.html)
-
-Accommodation
-
-- [Hotel Savoy](https://www.seleqtionshotels.com/en-in/hotels/savoy-ooty) $500 a night
-- [Ooty Airbnb](https://www.airbnb.com.au/s/Ooty--Tamil-Nadu--India/homes?refinement_paths%5B%5D=%2Fhomes&acp_id=3c9c79ef-65cc-4d63-82da-1bd303380b7e&date_picker_type=calendar&checkin=2027-01-23&checkout=2027-01-25&search_type=autocomplete_click&flexible_trip_lengths%5B%5D=one_week&monthly_start_date=2026-07-01&monthly_length=3&monthly_end_date=2026-10-01&price_filter_input_type=2&price_filter_num_nights=1&channel=EXPLORE&zoom_level=13&place_id=ChIJjdfztYS9qDsRQj8-yRTbmxc&location_bb=QTcTdUKZdJ5BNhpxQplRcg%3D%3D&adults=2)
-
-  - [one room "house" in Ooty](https://www.airbnb.com.au/rooms/1641732355165990929?adults=2&check_in=2027-01-23&check_out=2027-01-25&search_mode=regular_search&source_impression_id=p3_1781064270_P3w_eGvQ0pn3SJkn&previous_page_section_name=1000&federated_search_id=06421cc2-9cb5-4363-b8fa-0c2e4ed45f29&scroll_to_review=1699942472039907718&review_page_entrypoint=show_more)
-
-    Looks like the one.
-  - [BnB outside Coonor](https://www.airbnb.com.au/rooms/974645034426647072?adults=2&check_in=2027-01-23&check_out=2027-01-25&search_mode=regular_search&source_impression_id=p3_1781064270_P3e1LZBHFXqcrGMY&previous_page_section_name=1000&federated_search_id=06421cc2-9cb5-4363-b8fa-0c2e4ed45f29&scroll_to_review=1696952615278573014&review_page_entrypoint=show_more) - probably too far out
-
-    Not available 
 
 ### Other Tamil Nadu
 
@@ -359,6 +354,51 @@ Options
 
 - [UPI for foreigners](https://wise.com/in/blog/upi-for-foreigners)
 - [cheq](https://chequpi.com) - apparently a "UPI provider", flashy website, confirms physical authorisation required
+
+
+## Bhopal **Deprecated**
+
+Accommodation
+
+- [Jehan Numa Retreat](https://www.jehannuma.com/retreat-bhopal/)
+
+Activities
+
+- [Rock art](https://www.incredibleindia.gov.in/en/madhya-pradesh/bhopal/exploring-the-rock-art-wonders-of-madhya-pradesh)
+
+### Ooty (hill station) **deprecated**
+
+[Wikitravel Ooty](https://wikitravel.org/wiki/en/index.php?title=Ooty&mobileaction=toggle_view_desktop)
+
+Possible tour packages
+
+- [Quora advice](https://www.quora.com/We-are-planning-a-2-day-tour-to-Ooty-from-Chennai-How-should-we-plan-it)
+- [IRTC](https://www.irctctourism.com/pacakage_description?packageCode=SMR008) 
+- [Chennai tours and travels](https://chennaitourstravels.com/ooty-ss-tour-package.php)
+
+  - 2 overnight trips there and back
+  - 2 nights in Ooty
+- [MakeMyTrip](https://www.makemytrip.com/holidays-india/ooty-packages-from-chennai.html)
+
+  - [Ooty premium vacay](https://holidayz.makemytrip.com/holidays/india/package?depCity=Chennai&dateSearched=31%2F01%2F2027&dest=Ooty&destValue=Ooty&version=3&affiliate=MMT&duration=2_5&hotelChoice=4_4&id=62071&listingClassId=12&depDate=2027-01-31&fromCity=Chennai&variantId=FLIGHT_CAR_74A17B57&searchDate=2027-01-31&pkgType=FIT)
+
+    Flights to near ooty with transfers. - $1200 total
+
+  Getting around
+
+  - [taxi/tour company in Ooty](https://www.bestootytravels.com/tariff.html)
+
+Accommodation
+
+- [Hotel Savoy](https://www.seleqtionshotels.com/en-in/hotels/savoy-ooty) $500 a night
+- [Ooty Airbnb](https://www.airbnb.com.au/s/Ooty--Tamil-Nadu--India/homes?refinement_paths%5B%5D=%2Fhomes&acp_id=3c9c79ef-65cc-4d63-82da-1bd303380b7e&date_picker_type=calendar&checkin=2027-01-23&checkout=2027-01-25&search_type=autocomplete_click&flexible_trip_lengths%5B%5D=one_week&monthly_start_date=2026-07-01&monthly_length=3&monthly_end_date=2026-10-01&price_filter_input_type=2&price_filter_num_nights=1&channel=EXPLORE&zoom_level=13&place_id=ChIJjdfztYS9qDsRQj8-yRTbmxc&location_bb=QTcTdUKZdJ5BNhpxQplRcg%3D%3D&adults=2)
+
+  - [one room "house" in Ooty](https://www.airbnb.com.au/rooms/1641732355165990929?adults=2&check_in=2027-01-23&check_out=2027-01-25&search_mode=regular_search&source_impression_id=p3_1781064270_P3w_eGvQ0pn3SJkn&previous_page_section_name=1000&federated_search_id=06421cc2-9cb5-4363-b8fa-0c2e4ed45f29&scroll_to_review=1699942472039907718&review_page_entrypoint=show_more)
+
+    Looks like the one.
+  - [BnB outside Coonor](https://www.airbnb.com.au/rooms/974645034426647072?adults=2&check_in=2027-01-23&check_out=2027-01-25&search_mode=regular_search&source_impression_id=p3_1781064270_P3e1LZBHFXqcrGMY&previous_page_section_name=1000&federated_search_id=06421cc2-9cb5-4363-b8fa-0c2e4ed45f29&scroll_to_review=1696952615278573014&review_page_entrypoint=show_more) - probably too far out
+
+    Not available 
 
 
 
