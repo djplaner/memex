@@ -14,7 +14,9 @@ tags: travel
 See: [[india-2027-planning#new-delhi]]
 
 - Sightseeing New Delhi 
+- Diner at [Indian Accent](https://www.indianaccent.com/newdelhi)
 - Overnight at The Lodhi
+- [ ] Remind Desert Haveli Guest House about airport transfer for tomorrow
 
 ## 3: 14/01/27 - Thu - Delhi to Jaisalmer 
 
@@ -30,11 +32,14 @@ See: [[india-2027-planning#Jaisalmer]]
 - Desert via sunset tour
 - Overnight (until around midnight) at [Desert Haveli Guest House](https://www.jaisalmerdeserthaveli.in/)
 
+Other
 
 - [travel guide to Jaisalmer](https://travelmelodies.com/visiting-jaisalmer-travel-guide/) - includes accommodation options
 - [train to Jaisalmer tourist experience](https://awaywiththesteiners.com/bus-or-train-jodhpur-to-jaisalmer/)
 
 ## 5: 16/01/27 - Sat - Jaisalmer to Jaipur
+
+See: [[india-2027-planning#Jaipur]]
 
 - Jaisalmer to Jaipur on Ranikhet Express to Jaipur 02:15 to 14:55
 - Book into hotel, recover and explore
@@ -42,10 +47,7 @@ See: [[india-2027-planning#Jaisalmer]]
 
 ## 6: 17/01/27 - Sun - Jaipur (TBD)
 
-See: [[india-2027-planning#Jaipur]]
 
-- Very early morning arrival and checkin somewhere
-- Sightsee Jaipur
 
 
 ## 7: 18/01/27 - Mon - Jaipur (TBD)
