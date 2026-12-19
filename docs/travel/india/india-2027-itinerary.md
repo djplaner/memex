@@ -60,24 +60,31 @@ Overnight in Jaipur
 ## 8: 19/01/27 - Tue - Jaipur to Agra (TBD)
 
 - Jaipur to Agra by [personal car](https://www.viator.com/en-AU/tours/Jaipur/Private-Transfer-From-Jaipur-to-Agra-including-Fatehpur-Sikri/d4627-22327P44) |
-
-Overnight in Agra 
-
-- [Hotel Taj Resorts](https://www.hoteltajresorts.com) |
+- Overnight at the [Hotel Grand Imperial](https://www.hotelgrandimperial.com)
 
 ## 9: 20/01/27 - Wed - Agra (TBD)
 
 See: [[india-2027-planning#agra]]
 
 - Taj Mahal and sightseeing in Agra 
+- Overnight at the [Hotel Grand Imperial](https://www.hotelgrandimperial.com)
 
 ## 10: 21/01/27 - Thu - Agra to Kochi (TBD)
 
+Agra to Kochi 
 
-## 11: 22/01/27 - Fri - Kochi (TBD)
+- Agra to Mumbai: 15:50-18:05
+- Mumbai to Kochi: 21:05-23:00
 
-- Sightsee bhopal
-- overnight in Bhopal
+
+- [Noah Sky Suites](https://www.noahskysuites.com/room-list/) - near airport, one night. ~$85
+ 
+    See booking.com for more options
+
+## 11: 22/01/27 - Fri - Fort Kochi (TBD)
+
+- Transfer to Fort Kochi 
+
 
 ## 12: 23/01/27 - Sat - Kochi (TBD)
 

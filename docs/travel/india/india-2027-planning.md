@@ -231,9 +231,11 @@ Accommodation (near Taj Mahal)
 - [Hotel Grand Imperial](https://www.hotelgrandimperial.com) -  $232 for 2 nights
 
   Grand old hotel. Booking.com has a special, over 50% off. On a [really good room](https://www.hotelgrandimperial.com/chamber-of-prince.html). Bit more of a distance from the Taj.
+
 - [Orchid retreat](https://theorchidagra.com) - ~$100 for 2 nights
 
   20 minute walk to Taj. Well reviewed. Higher than Taj Resorts
+
 - [Taran Bliss homestay](https://www.booking.com/hotel/in/taran-bliss-home-stay.en-gb.html?aid=304142&label=gen173nr-10CAsobEIVdGFyYW4tYmxpc3MtaG9tZS1zdGF5SDNYBGgPiAEBmAEzuAEHyAEM2AED6AEB-AEBiAIBqAIBuALDn4jZBsACAdICJDcxMTk5M2Y5LWRmOGItNDQ3Yy04MTNjLTRlNDQyMzFhNTQxMtgCAeACAQ&sid=5e4aec580d1e3acc7e268d03bddb2aa0&all_sr_blocks=1313310101_438848914_0_42_0&checkin=2027-01-19&checkout=2027-01-21&dest_id=-2088244&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=1313310101_438848914_0_42_0&hpos=1&matching_block_id=1313310101_438848914_0_42_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1313310101_438848914_0_42_0__408240&srepoch=1797394519&srpvid=32a2990a11f64e92cbf1f21e2463e0a1&type=total&ucfs=1&) - ~$80 for 2 nights
 - [Hotel Taj Resorts](https://www.hoteltajresorts.com) ~$120 for 2 nights
 
@@ -308,18 +310,45 @@ Possible approach
 - Transfer to a hill station (e.g. Munnar)
 - Move onto Chennai to arrive on the 28th
 
-### Kochi
+## Kochi
 
-Down by the coast
+First night at airport
 
+- [Noah Sky Suites](https://www.noahskysuites.com/room-list/) - near airport, one night. ~$85
+ 
+    See booking.com for more options
+
+- [Once upon the river](https://www.onceupontheriver.com)
+
+
+Accommodation - question about exactly where to stay
+
+Fort Kochi
+
+- [Seacoast Inn B&B](https://seacoastinn.in) - Fort Kochi ~$80 a night. Walking distance to sights -- looks like the one here
 - [Kerala backwaters](https://www.lonelyplanet.com/articles/guide-to-kerala-backwaters)
 - [Reds Residence homestay](https://www.redsresidency.in)
 - [Purity resort](https://www.purityresort.com) - $1200 3 nights
 - [Greenpalm homes (homestay)](https://greenpalmhomes.com)
 
+Things to do
+
+- [Lonely planet](https://www.lonelyplanet.com/destinations/india/kerala/kochi-cochin) - [Walk thru lanes of Kochi](https://www.lonelyplanet.com/articles/kochi-the-queen-of-arabian-sea)
+
+  - [Muziris](https://www.keralatourism.org/muziris) - conservation site harking back to very early India history (3000 BCE). Day tours best option
+
+    - [5 Senses tour](https://5sensestours.com/tour/lost-port-of-muziris-tour/) $220 for 10 hour private tour ([well reviewed](https://www.tripadvisor.com/AttractionProductReview-g297633-d33972309-Private_Muziris_Tour_Discover_Keralas_Lost_Spice_Port-Kochi_Cochin_Ernakulam_Distr.html))
+  - Fort Kochi - Portugese fort remains (not much) and neighbourhood
+- [Kochi rough guide](https://www.roughguides.com/india/kerala/kochi-cochin/)
+- [Kochi community wiki](https://rkochi.com/posts/tourist-guide)
+
 ### Munnar
 
 Up in [the mountains](https://www.lonelyplanet.com/destinations/india/tamil-nadu/the-western-ghats)
+
+- [Where to stay in Munar](https://charlieontravel.com/where-to-stay-munnar/) - UK couple's take
+
+  They suggest staying outside of the town (for the quiet). And recommend against long drives.
 
 - [Munnar tourist places](https://www.munnartouristplaces.com)
 - [TripAdvisor list of hotels](https://www.tripadvisor.com.au/Hotels-g8342248-a_sort.POPULARITY-Pallivasal_Munnar_Idukki_District_Kerala-Hotels.html)

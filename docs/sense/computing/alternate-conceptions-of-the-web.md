@@ -14,6 +14,9 @@ The original mind experiment and what we might have had - [[as-we-may-think]] (B
 
 ## Examples
 
+- [Between silos and gardens](https://jlopes.eu/blog/between-silos-and-gardens/)
+
+    Indieweb inspired post that explains the basics of a "garden" approach in a visually and technically interesting way.
 - [Nice touches](https://www.joshwcomeau.com/css/interactive-guide-to-grid/)
 - [Sample knowledge graph](https://www.jamestharpe.com/markdown/)
 
