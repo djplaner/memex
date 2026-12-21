@@ -299,16 +299,19 @@ Questions
 
 Possible approach
 
-- After Agra, fly Delhi to Kochi (20th or 21st)
-  - DEL-Kochi 15:25-18:35, INR 28,000
-  - May be able to fly Agra to Kochi (via Delhi)
-  - 21st-23rd at seaside resort
-  - 24th travel to Munnar
-  - 24th-27th at Munnar
-  - 27th/28th travel to Chennai
-- Time in a seaside resort
-- Transfer to a hill station (e.g. Munnar)
-- Move onto Chennai to arrive on the 28th
+After Agra
+
+- Fly to Kochi arrive late 21/1, overnight at airport hotel
+- 22/1-24/1 - Fort Kochi 
+  - 23/1 Munnirs (sp?)
+- 24/1 transfer to Munnar
+- 24/1-27/1 Munnar 
+- 27/1 transfer to near Kochi airport, overnight there
+  - [Hyatt regency malayattoor](https://www.hyatt.com/hyatt-regency/en-US/cokrm-hyatt-regency-kochi-malayattoor?src=corp_lclb_google_seo_cokrm&utm_source=google&utm_medium=organic&utm_campaign=lmr) ~$250
+  - [Port Muziris](https://www.marriott.com/en-us/hotels/coktx-port-muziris-a-tribute-portfolio-hotel-kochi/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0) much closer, cheaper **sold out**
+- 28/1 Fly Kochi-Chennai 9am flight
+- 28/1 pick up tickets
+- 28/1-1/2 Chennai
 
 ## Kochi
 
@@ -319,12 +322,14 @@ First night at airport
     See booking.com for more options
 
 - [Once upon the river](https://www.onceupontheriver.com)
+- [Flora airport hotel convention](https://www.florahospitality.com/india/flora-airport-hotel-convention-centre/)
 
 
 Accommodation - question about exactly where to stay
 
 Fort Kochi
 
+- [Le Mont Lagoon Homestay](https://www.booking.com/hotel/in/le-mont-lagoon.en-gb.html?aid=2097750&label=r2r08--01a29165-0eae-704a-bdea-05cae532c751&sid=ee7efe8b32c3629f36c4a1180dd7281e&all_sr_blocks=1679575801_441583228_2_1_0_1478899&checkin=2027-01-22&checkout=2027-01-24&dest_id=-2093645&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=2&highlighted_blocks=1679575801_441583228_2_1_0_1478899&hpos=2&map=1&matching_block_id=1679575801_441583228_2_1_0_1478899&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1679575801_441583228_2_1_0_1478899_1035761&srepoch=1797735932&srpvid=33c515b83aca0876&type=total&ucfs=1&#map_closed) less than $200 for 2 nights, across from Fort Kochi
 - [Seacoast Inn B&B](https://seacoastinn.in) - Fort Kochi ~$80 a night. Walking distance to sights -- looks like the one here
 - [Kerala backwaters](https://www.lonelyplanet.com/articles/guide-to-kerala-backwaters)
 - [Reds Residence homestay](https://www.redsresidency.in)
@@ -356,7 +361,15 @@ Up in [the mountains](https://www.lonelyplanet.com/destinations/india/tamil-nadu
   - [Winermere estate](https://windermeremunnar.com) - probably no rooms
   - [Blackberry nature resort](https://blackberryresorts.com) - only on 26th/27th - $120 a night
 
-Train back to Chennai would start at Tirupur
+Accommodation
+
+- [Saray Munnar](https://voyehomes.com/4-star-resorts-in-munnar-with-pool-ulc) $600 for a jacuzzi room
+- [Flower Valley Plantation homestay](https://flowervalleymunnar.com) $586 three nights, very well reviewed, 1 room left, 40 minutes out of Munnar, vegan food might be pushing it up hill
+- [Panoramic Getaway](https://thepanoramicgetaway.in) - 5 star
+- [Chandy Hotels](https://chandyshotelsandresorts.com/dining.html) TripAdvisor's #1, $435 for a suite
+- [Munnar homestay](https://www.airbnb.com.au/rooms/1354776599448366419?adults=2&check_in=2027-01-24&check_out=2027-01-27&search_mode=regular_search&source_impression_id=p3_2128bb86-224c-4b91-89bc-629b842c05b1_b88e983f-58f0-4762-a877-488a030fe04a_0_1354776599448366419_5&previous_page_section_name=1000&federated_search_id=2128bb86-224c-4b91-89bc-629b842c05b1&scroll_to_review=1824421945928908495&review_page_entrypoint=show_more) - cheapish, outside Munnar
+
+
 
 ## Cricket
 

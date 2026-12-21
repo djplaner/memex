@@ -46,8 +46,7 @@ See: [[india-2027-planning#Jaipur]]
 
 ## 6: 17/01/27 - Sun - Jaipur (TBD)
 
-
-
+- Day tour or rest and recover
 
 ## 7: 18/01/27 - Mon - Jaipur (TBD)
 
@@ -88,11 +87,9 @@ Agra to Kochi
 
 ## 12: 23/01/27 - Sat - Kochi (TBD)
 
-Tamil Nadu Express - 6:50am
 
 ## 13: 24/01/27 - Sun - Kochi to Munnar (TBD)
 
-Tamil nadu express - Arrive - 6:35am 
 
 Accommodation
 
