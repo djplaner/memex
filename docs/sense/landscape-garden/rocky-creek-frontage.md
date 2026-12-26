@@ -17,6 +17,8 @@ Most of the northern boundary of [[wood-duck-meadows]] is what we've chosen to l
 
     From [March 2026](#march-2026) [[riparian-restoration]] commenced. Prior to and at the same time other work has focused on cleaning up the buffer zones.
 
+    Come the end of 2026 and the rain/heat is bringing everything back, including a lot of green panic. 
+
 ## History
 
 {{ bubbleCollection( 'work-rocky-creek-frontage') }}

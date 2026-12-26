@@ -74,56 +74,67 @@ Agra to Kochi
 
 - Agra to Mumbai: 15:50-18:05
 - Mumbai to Kochi: 21:05-23:00
+- Trying to book [Victoria Suites](https://victoriasuitesairporthotel.com)
 
-
-- [Noah Sky Suites](https://www.noahskysuites.com/room-list/) - near airport, one night. ~$85
- 
-    See booking.com for more options
 
 ## 11: 22/01/27 - Fri - Fort Kochi (TBD)
 
 - Transfer to Fort Kochi 
+- Afternoon walking around Fort Kochi
+- Overnight at [La Lune Fort Kochi](https://lalunehomes.com)
 
 
 ## 12: 23/01/27 - Sat - Kochi (TBD)
 
+- Lazy day...TBD, Muziris tour too expensive
+- Overnight at [La Lune Fort Kochi](https://lalunehomes.com)
 
 ## 13: 24/01/27 - Sun - Kochi to Munnar (TBD)
 
-
-Accommodation
-
-- [Radisson Blu Resort](https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-mamallapuram-temple-bay)|
+- Transfer to Munnar accommodation
+- Overnight at [Amber Dale Luxury Hotel & Spa](https://kondodyhotels.com/amber-dale-luxury-hotel-spa-munnar.html)
 
 ## 14: 25/01/27 - Mon - Munnar (TBD)
 
-Day in Mahabalipuram [Day tour](https://www.tripadvisor.com.au/AttractionProductReview-g304556-d11989824-Mahabalipuram_tour_by_Tourism_Ministry_approved_company-Chennai_Madras_Chennai_Dis.html)|
+- Overnight at [Amber Dale Luxury Hotel & Spa](https://kondodyhotels.com/amber-dale-luxury-hotel-spa-munnar.html)
 
 ## 15: 26/01/27 - Tue - Munnar (TBD)
 
-## 16: 27/01/27 - Wed - Munnar to Chennai (TBD)
+- Overnight at [Amber Dale Luxury Hotel & Spa](https://kondodyhotels.com/amber-dale-luxury-hotel-spa-munnar.html)
 
-## 17: 28/01/27 - (Probably arriving) Chennai (TBD)
+## 16: 27/01/27 - Wed - Munnar to Kochi (TBD)
 
+- Transfer to Kochi Airport accommodation
+- Overnight at [Once Upon the River, Aluva](https://www.onceupontheriver.com)
+
+## 17: 28/01/27 - Kochi to Chennai (TBD)
+
+- Fly Kochi to Chennai (09:00 to 10:15)
 - pick up cricket tickets 
+- Afternoon sightseeing Chennai
+- Overnight in requested AirBnB
 
-Accommodation
-
-- Chennai [Apartment AirBnB](https://www.airbnb.com.au/rooms/1636658340932174697?check_in=2027-01-28&check_out=2027-01-31&location=chennai&search_mode=regular_search&source_impression_id=p3_1782013940_P3JASH0WG_u4Zw8q&previous_page_section_name=1001&federated_search_id=de0710f0-ec3a-4462-8d2b-9fc9edbf246a&scroll_to_review=1702078010696112374&review_page_entrypoint=show_more), 
-- [Heritage family stay](https://www.airbnb.com.au/rooms/1583627872714822190?check_in=2027-01-28&location=chennai&search_mode=regular_search&source_impression_id=p3_1782014616_P3MrlIM9FqOsXQM8&previous_page_section_name=1001&federated_search_id=28b3da00-579c-46c8-aab6-ad0b7fc06ac7&review_page_entrypoint=show_more&guests=2&adults=2&check_out=2027-02-02&scroll_to_review=1713500113451178048)|
 
 ## 18: 29/01/27 - Chennai (TBD)
 
 - Test cricket
+- Overnight in requested AirBnB
 
 ## 19: 30/01/27 - Chennai (TBD)
 
-Day trip to Malbu....
+Tour Chennai - auto or similar
+- Overnight in requested AirBnB
+
 
 ## 20: 31/01/27 - Chennai (TBD)
 
+
+- Transfer to [Mamallapuram](https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-mamallapuram-temple-bay) and overnight there
+
 ## 21: 01/02/27 - Chennai (TBD)
 
+- Day trip around Mamallapuram
+- Airport shuttle to airport
 - Depart for Brisbane (23:25)
 
 ## 22: 02/02/27 - Chennai to BNE

@@ -13,58 +13,67 @@ Early explorations informing a plan to visit India in late January/early Februar
 ## Planning
 
 - [SmartTraveller advice](https://www.smartraveller.gov.au/destinations/asia/india)
+- [[india-preparation]]
+
+
 
 ### To do
 
 Jaisalmer
 
-- Accommodation
-- Sightseeing
-- Transfers to Agra
+- [x] Accommodation
+- [x] Sightseeing - need to respond/decide
+- [x] Transfers and train to Jaipur
+
+Jaipur
+
+- [x] Transfers 
+- [x] Accommodation
+- [ ] Sightseeing 
 
 Agra
 
-- Accommodation
-- Other sightseeing
-- Flights to Kochi
+- [x] Accommodation
+- [ ] sightseeing 
+- [x] Flights to Kochi
 
 Kochi
 
 - Accommodation
-- Sightseeing
-- Transfers to Munnar
+
+  - [ ] Airport on arrival - in communication with hotel
+  - [ ] Fort Kochi - Request sent via booking.com
+
+- [ ] Sightseeing
+- [ ] Transfers to Munnar
 
 Munnar
 
-- Acommodation
-- Sightseeing
-- Transfers to Chennai
+- [x] Accommodation
+- [ ] Sightseeing
+- [ ] Transfers to Kochi 
+
+  - [x] Accommodation at Kochi Airport
+- [x] Flights to Chennai
 
 Chennai
 
-- Accommodation
-- Sighseeing
-- Airport transfer
+- [x] Accommodation
+- [ ] Sightseeing
+- [x] Airport transfer
 
 Other
 
 - App install
 
-    - Uber
-    - UPI?
+    - [ ] Uber
+    - [ ] UPI
     - ??
+- [ ] Print necessary documents
+- [ ] Probiotics etc.
+- [ ] Airtags
+- [ ] mobile phone sims
 
-
-
-### Questions
-
-- India SIM or e-Sim?
-
-  e-sim for 2/3 weeks. Easier to set up.
-
-- Apps to install?
-- What rest days are built in?
-- Payment? How widespread is UPI (ApplePay)? see [payment](#payment-options)
 
 ### Itineraries
 
@@ -248,6 +257,13 @@ Accommodation (near Taj Mahal)
 
 Accommodation
 
+- [Farmstay](https://www.airbnb.com.au/rooms/1441277673007920627?adults=2&check_in=2027-01-28&check_out=2027-02-01&guests=2&search_mode=regular_search&source_impression_id=p3_8775e939-7876-4702-9781-4043a6dff5ba_3879e5ca-84c4-4349-bb48-4925afa1b717_0_1441277673007920627_9&previous_page_section_name=1000&federated_search_id=8775e939-7876-4702-9781-4043a6dff5ba) - (1 acre), near southern beach, 20km from stadium,
+- [Ramada by Wynhdam](https://www.wyndhamhotels.com/ramada/chennai-india/ramada-chennai-egmore?CID=LC:wmcic5n98gs1g0r:46821&iata=00093796)
+- [The Savera](https://www.saverahotel.com) 4 star - ~150 a night
+- The Madras Grand - Hotel Egmore
+- [Mylapore apartment](https://www.airbnb.com.au/rooms/2859527?adults=2&check_in=2027-01-28&check_out=2027-02-01&guests=2&search_mode=regular_search&photo_id=1108900556&source_impression_id=p3_64dc6d70-87f1-4acb-ada7-75682dedbd3c_641a7dcb-f82e-4cf4-afe4-1c9e26dc641d_0_2859527_0&previous_page_section_name=1000&federated_search_id=64dc6d70-87f1-4acb-ada7-75682dedbd3c) - $482 for 5 nights - 30/40 minute walk to stadium, near the beach - guest favourite - 4.96 ~50 reviews
+- [Another mylapore](https://www.airbnb.com.au/rooms/1274354004400122198?adults=2&check_in=2027-01-28&check_out=2027-02-01&guests=2&search_mode=regular_search&source_impression_id=p3_ff3fb02a-ba02-4587-9911-bf4f26f2454f_57ee8b05-71fe-461d-99db-2ba54d0f70f1_0_1274354004400122198_16&previous_page_section_name=1000&federated_search_id=ff3fb02a-ba02-4587-9911-bf4f26f2454f&scroll_to_review=1841825510882023099&review_page_entrypoint=show_more) - $270 for 5 nights, 2 bedrooms
+- [TIny home river view](https://www.airbnb.com.au/rooms/1800626825524179910?adults=2&check_in=2027-01-28&check_out=2027-02-01&guests=2&search_mode=regular_search&photo_id=2923274973&source_impression_id=p3_28bfb441-596a-4d39-8493-d925e50b059d_dd69a3d7-0fcd-45de-970f-9f651e614f3d_0_1800626825524179910_3&previous_page_section_name=1000&federated_search_id=28bfb441-596a-4d39-8493-d925e50b059d) - Almost 1.5 hour walk to staduium (but that would be one day)
 - [Leela Palace](https://www.theleela.com/the-leela-palace-chennai)
 
   Seaside view, airport transfers, possible luxury treat at the end
@@ -266,9 +282,6 @@ Accommodation
 
   $190 for 5 nights
 
-- [Heritage 2bdr place - near cricket and Marina beach](https://www.airbnb.com.au/rooms/1583627872714822190?check_in=2027-01-28&location=chennai&search_mode=regular_search&source_impression_id=p3_1782014616_P3MrlIM9FqOsXQM8&previous_page_section_name=1001&federated_search_id=28b3da00-579c-46c8-aab6-ad0b7fc06ac7&review_page_entrypoint=show_all&guests=2&adults=2&check_out=2027-02-02)
-
-  $393 for 5 nights
 
 
 
@@ -276,6 +289,7 @@ Things to do
 
 - [private tour of Mahabalipuram](https://www.tripadvisor.com.au/AttractionProductReview-g304556-d11989824-Mahabalipuram_tour_by_Tourism_Ministry_approved_company-Chennai_Madras_Chennai_Dis.html)
 - [private tour of Mahabalipuram and Pondicherry](https://www.tripadvisor.com.au/AttractionProductReview-g304556-d19494654-Mahabalipuram_Pondicherry_one_day_trip_from_Chennai_with_Lunch-Chennai_Madras_Chen.html)
+
 
 ## Tamil Nadu
 
@@ -329,7 +343,6 @@ Accommodation - question about exactly where to stay
 
 Fort Kochi
 
-- [Le Mont Lagoon Homestay](https://www.booking.com/hotel/in/le-mont-lagoon.en-gb.html?aid=2097750&label=r2r08--01a29165-0eae-704a-bdea-05cae532c751&sid=ee7efe8b32c3629f36c4a1180dd7281e&all_sr_blocks=1679575801_441583228_2_1_0_1478899&checkin=2027-01-22&checkout=2027-01-24&dest_id=-2093645&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=2&highlighted_blocks=1679575801_441583228_2_1_0_1478899&hpos=2&map=1&matching_block_id=1679575801_441583228_2_1_0_1478899&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1679575801_441583228_2_1_0_1478899_1035761&srepoch=1797735932&srpvid=33c515b83aca0876&type=total&ucfs=1&#map_closed) less than $200 for 2 nights, across from Fort Kochi
 - [Seacoast Inn B&B](https://seacoastinn.in) - Fort Kochi ~$80 a night. Walking distance to sights -- looks like the one here
 - [Kerala backwaters](https://www.lonelyplanet.com/articles/guide-to-kerala-backwaters)
 - [Reds Residence homestay](https://www.redsresidency.in)
@@ -343,9 +356,15 @@ Things to do
   - [Muziris](https://www.keralatourism.org/muziris) - conservation site harking back to very early India history (3000 BCE). Day tours best option
 
     - [5 Senses tour](https://5sensestours.com/tour/lost-port-of-muziris-tour/) $220 for 10 hour private tour ([well reviewed](https://www.tripadvisor.com/AttractionProductReview-g297633-d33972309-Private_Muziris_Tour_Discover_Keralas_Lost_Spice_Port-Kochi_Cochin_Ernakulam_Distr.html))
+    - [Muziris Heritage tour](https://www.cochinmagic.com/muziris-heritage.html)
+    - [Muziris Heritage](https://muzirisheritage.in)
   - Fort Kochi - Portugese fort remains (not much) and neighbourhood
 - [Kochi rough guide](https://www.roughguides.com/india/kerala/kochi-cochin/)
 - [Kochi community wiki](https://rkochi.com/posts/tourist-guide)
+
+Transfers
+
+- [Uber innercity](https://m.uber.com/go/intercity/) ~$70 for a Premier (2023+ sedan), but reverse won't work
 
 ### Munnar
 
@@ -361,15 +380,24 @@ Up in [the mountains](https://www.lonelyplanet.com/destinations/india/tamil-nadu
   - [Winermere estate](https://windermeremunnar.com) - probably no rooms
   - [Blackberry nature resort](https://blackberryresorts.com) - only on 26th/27th - $120 a night
 
+Final list
+
+- [Amber Dale Luxury Hotel and Spa](https://kondodyhotels.com/amber-dale-luxury-hotel-spa-munnar.html), 4.9 3000+ reviews  $447 for 3 nights
+- [Panoramic Getaway](https://thepanoramicgetaway.in) - 5 star - close to $1000 for 3 nights
+
 Accommodation
 
+- **do a better map based search for nice places near some of the towns**
 - [Saray Munnar](https://voyehomes.com/4-star-resorts-in-munnar-with-pool-ulc) $600 for a jacuzzi room
 - [Flower Valley Plantation homestay](https://flowervalleymunnar.com) $586 three nights, very well reviewed, 1 room left, 40 minutes out of Munnar, vegan food might be pushing it up hill
-- [Panoramic Getaway](https://thepanoramicgetaway.in) - 5 star
 - [Chandy Hotels](https://chandyshotelsandresorts.com/dining.html) TripAdvisor's #1, $435 for a suite
 - [Munnar homestay](https://www.airbnb.com.au/rooms/1354776599448366419?adults=2&check_in=2027-01-24&check_out=2027-01-27&search_mode=regular_search&source_impression_id=p3_2128bb86-224c-4b91-89bc-629b842c05b1_b88e983f-58f0-4762-a877-488a030fe04a_0_1354776599448366419_5&previous_page_section_name=1000&federated_search_id=2128bb86-224c-4b91-89bc-629b842c05b1&scroll_to_review=1824421945928908495&review_page_entrypoint=show_more) - cheapish, outside Munnar
+- [The Grand Cliff](https://www.thegrandcliff.com) approaching $1000
 
 
+Things to do
+
+- [10 best things to do in Munnar](https://charlieontravel.com/things-to-do-munnar/) from overseas tourist
 
 ## Cricket
 
