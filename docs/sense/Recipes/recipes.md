@@ -1,6 +1,8 @@
 ---
 title: Recipes
 type: note
+tags:
+- recipes
 ---
 ## Gra's recipes - via Mum's book
 
@@ -20,9 +22,11 @@ Other baking recipes
 
 - [[gloria-hyatts-scone-recipe]]
 
-## Lamb
+## Lamb, Beef
 
 - [[lamb-massaman-curry]]
+- [[strip-loin-roast]]
+
 
 ## "Chinese"
 
@@ -69,6 +73,7 @@ Other baking recipes
 [easy-chocolate-brownies]: easy-chocolate-brownies "Easy chocolate brownies"
 [gloria-hyatts-scone-recipe]: gloria-hyatts-scone-recipe "Gloria Hyatt’s scone recipe"
 [lamb-massaman-curry]: lamb-massaman-curry "Massaman Lamb Curry"
+[strip-loin-roast]: strip-loin-roast "Strip loin roast"
 [stir-fried-pork-fillets]: stir-fried-pork-fillets "Kylie Kwong's Stir-Fried Pork Fillets"
 [fried-green-beans-chilli]: fried-green-beans-chilli "Kylie Kwong's Spicy dry-fried green beans with hoisin sauce"
 [stir-fried-noodles]: stir-fried-noodles "Stir fried noodles"
