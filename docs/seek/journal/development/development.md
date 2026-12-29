@@ -15,8 +15,9 @@ Current active projects include
 
 - [[wood-duck-observations]]
 
-    - [[observation-stats]]
-    - [[travel-history]]
+    - [[observation-stats]] 
+    - [x] [[travel-history]]
+    - [[fix-observation-reverse-date]] **CURRENT PROJECT**
 
 - [[open-graph-per-page]] doesn't seem to be working, not including image in the HTML???
 
@@ -31,6 +32,7 @@ Past projects - mostly [[computational-components]]
 [wood-duck-observations]: ../../../colophon/wood-duck-observations "Wood Duck observations"
 [observation-stats]: observation-stats "Observation stats"
 [travel-history]: travel-history "Travel history"
+[fix-observation-reverse-date]: fix-observation-reverse-date "Fix observation reverse date"
 [open-graph-per-page]: ../../../colophon/open-graph-per-page "Open graph per page"
 [fixing-open-graph]: fixing-open-graph "Fixing open graph"
 [open-graph-mastodon]: open-graph-mastodon "Open graph and mastodon"

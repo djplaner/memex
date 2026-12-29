@@ -36,14 +36,17 @@ Apps
 
 [Allianz through Westpac](https://westpac-get.allianz-assistance.com.au/)
 
-1. Where are you going?
-2. How long are you going for?
-3. What are you going do at the destination?
-4. Are you taking any valuable items?
-5. Any existing conditions?
+## Probiotics
+
+There are [questions about the efficacy](https://pmc.ncbi.nlm.nih.gov/articles/PMC6232657/)
+
+[Other work](https://www.sciencedirect.com/science/article/pii/S1477893924000176) suggests that the following strains may help:  L. acidophilus, L. rhamnosus, L. fermentum, S. cerevisiae, and S. boulardii. Yet [more work](https://www.racgp.org.au/getattachment/1e3ff981-4531-46f1-a607-9275b728d8a1/attachment.aspx) is more concrete in offering support, especially for Saccharomyces boulardi.
+
+
+Chemist Warehouse lists [traveller probiotics](https://www.chemistwarehouse.com.au/search?query=probiotics%20traveller&contexts=default), including [one at half price](https://www.chemistwarehouse.com.au/buy/161002/naturopathica-sb-gastro-60-capsules)
+
 
 ## Resources
-
 
 - [Smarttraveller](https://www.smartraveller.gov.au/destinations/asia/india)
 

@@ -10,8 +10,6 @@ tags:
     Moved to `bubbleCollection` as more generic solution
 
     
-
-
 ## Purpose
 
 Implement an approach like [[wood-duck-history]] that uses a bubble to capture a days travel experience, but which allows those to be woven together into a single page for the associated trip.

@@ -14,17 +14,23 @@ description: Computational component to gather observations of animals, birds, i
 
 ??? note "Current To do"
 
-    1. [ ] Update importObservations.py to add table of observations to plant-life-list (as initial test case)
+    1. [x] Update importObservations.py to add table of observations to plant-life-list (as initial test case)
 
         1. [x] Trying to save the updated file 
         
         2. [x] Will need (probably) to add link data to linkDefs (currently working because I'm manually saving the life list files after the Python code updates - Foam is updating linkDefs)
 
-    3. [ ] Add some statistics before the tables on the life lists
+    3. [ ] [[eastern-yellow-robin]] observation date orders are wonky (mix of iNaturalist and eBird)
+
+    2. [ ] Add some statistics before the tables on the life lists
 
         - See [[observation-stats]]
             
-    2. [x] Remove observation bubbles from graphing 
+    3. [ ] Consider putting observation bubbles back in graphs - link back to species pages
+
+        - Should species page when displaying observations link to the observation page??
+
+    4. [ ] Auto add images to frontmatter (e.g. the first/last one)
 
 ??? note "Further ideas"
 
@@ -38,7 +44,7 @@ description: Computational component to gather observations of animals, birds, i
        - [x] remove from title "iNaturalist|eBird observation"
        - [ ] provide an observation macro that provides the boilerplate intro text for observations, drawing from frontmatter
        - [ ] Add details about status of iNaturalist observations (e.g. needs ID, research grade, etc)
-       - [ ] Support updating of iNaturalist observation pages (e.g. as status changes)
+       - [x] Support updating of iNaturalist observation pages (e.g. as status changes)
 
           - iNaturalist observations can be updated, need to check existing observation markdowns and update as necessary 
           - compare existing frontmatter with new and update as necessary from iNaturalist, don't update if frontmatter new
@@ -47,9 +53,8 @@ description: Computational component to gather observations of animals, birds, i
 
     3. Thinking about the nice to haves
 
-       - [ ] iNaturalist pages that include confirmation counts
+       - [x] iNaturalist pages that include confirmation counts
        - [x] Turn off life list generator and update documentation 
-       - [ ] implement a `lifeListGallery` macro for different observations: extract relevant bubbles, extract images, construct gallery page content
        - [ ] Need to look into merging old plants that don't have observations, but have entries in the plants folder - adding observation macros to the bottom of each page
        - [ ] Ditto for the link to `individual-plants` and how [[individual-plants]] links with the species
 
@@ -71,9 +76,24 @@ With an interest in [[regeneration]] of the [[wood-duck-meadows]] ecosystem come
 
 Currently, this includes the generation of
 
-1. [life lists](https://en.wikipedia.org/wiki/Life_list) (e.g. [[bird-life-list]], [[plant-life-list]], and [[other-fauna-life-list]]) which list all the relevant species included in the observations and which point to...
-2. Pages for each species (e.g. [[australasian-grebe]], [[brachychiton-rupestris]]) including background information and summaries of all the obervations.
-3. Individual pages acting as a data container for each observation (e.g. [[S191595567|observation]] of an Australian Ibis), but not typically viewed directly (yet).
+1. [life lists](https://en.wikipedia.org/wiki/Life_list) (e.g. [[bird-life-list]], [[plant-life-list]], and [[other-fauna-life-list]]) which list all the relevant species including links to species pages and some details about the observations.
+2. Species pages (e.g. [[australasian-grebe]], [[brachychiton-rupestris]], [[eastern-yellow-robin]]) including background information and summaries of all the observations.
+3. Observation pages (e.g. [[S191595567|observation]] of an Australian Ibis), but not typically viewed directly (yet).
+
+This is done via  
+
+- `importObservations.py` 
+
+  - generating life lists the first time, if empty (maybe)
+  - updating the actual life list within the `observations()` section for each of three life lists
+  - creating species pages if empty
+  - creating observation pages if empty, 
+
+    - iNaturalist - will update observation data within `observation()` section if already existing
+    - eBird - will not update content
+
+- macro `observations` adding observation data for each species page
+  
 
 Future work
 
@@ -239,6 +259,7 @@ Existing practice
 [other-fauna-life-list]: ../sense/Observations/other-fauna-life-list "Other-Fauna life list"
 [australasian-grebe]: ../sense/birdwatching/bird-species/australasian-grebe "Australasian Grebe"
 [brachychiton-rupestris]: ../sense/landscape-garden/plants/brachychiton-rupestris "Brachychiton rupestris (Queensland Bottle Tree)"
+[eastern-yellow-robin]: ../sense/birdwatching/bird-species/eastern-yellow-robin "Eastern Yellow Robin"
 [S191595567|observation]: ../sense/Observations/bird-observations/australianIbis/S191595567 "Australian Ibis (Threskiornis molucca) - 2024-03-21"
 [open-graph-per-page]: open-graph-per-page "Open graph per page"
 [bubbles-as-objects]: bubbles-as-objects "Bubbles as objects"
