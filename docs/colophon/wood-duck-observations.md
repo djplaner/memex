@@ -11,43 +11,33 @@ description: Computational component to gather observations of animals, birds, i
 
     **11 Nov 2026** Initial version finally fully working. Still much to do to make it "nice"
 
+    Still working on enabling eBird observations and species observation pages to be updatable (manually and auto) - and not using macros.
+
 
 ??? note "Current To do"
 
-    1. [x] Update importObservations.py to add table of observations to plant-life-list (as initial test case)
+    1. [ ] Individual observations can be updated both manually and automatically 
 
-        1. [x] Trying to save the updated file 
-        
-        2. [x] Will need (probably) to add link data to linkDefs (currently working because I'm manually saving the life list files after the Python code updates - Foam is updating linkDefs)
+       - Automatically - as changes happen to host observations (e.g. iNaturalist observation has new data)
+       - Manually - via an edit to the observation page through Foam
+       - [x] iNaturalist observations
+       - [ ] eBird
 
-    3. [ ] [[eastern-yellow-robin]] observation date orders are wonky (mix of iNaturalist and eBird)
+    2. [ ] Move species pages away from using macros (work done in `importObservations.py`) but allowing auto and manual updating.
 
-    2. [ ] Add some statistics before the tables on the life lists
-
-        - See [[observation-stats]]
             
+
+??? note "Further ideas"
+
     3. [ ] Consider putting observation bubbles back in graphs - link back to species pages
 
         - Should species page when displaying observations link to the observation page??
 
     4. [ ] Auto add images to frontmatter (e.g. the first/last one)
 
-??? note "Further ideas"
-
-    1. Individual observations can be updated both manually and automatically 
-
-       - Automatically - as changes happen to host observations (e.g. iNaturalist observation has new data)
-       - Manually - via an edit to the observation page through Foam
-
     2. Refinements to individual observation pages
 
        - [x] remove from title "iNaturalist|eBird observation"
-       - [ ] provide an observation macro that provides the boilerplate intro text for observations, drawing from frontmatter
-       - [ ] Add details about status of iNaturalist observations (e.g. needs ID, research grade, etc)
-       - [x] Support updating of iNaturalist observation pages (e.g. as status changes)
-
-          - iNaturalist observations can be updated, need to check existing observation markdowns and update as necessary 
-          - compare existing frontmatter with new and update as necessary from iNaturalist, don't update if frontmatter new
        - [x] change plant life list title to Plant life list - check other life lists
        - [ ] [[rhodosphaera]] - is a genus, not a species. Need to see if we can get specific - esp. with H&K's deep yellowwood
 
@@ -68,6 +58,20 @@ description: Computational component to gather observations of animals, birds, i
        - [ ] `addPlantPhoto` 
        - [ ] Figure out whether to use the `add<Observation>` scripts to create observations for existing photos - or leave as is (probably leave)
 
+    5. Future work
+
+       - refining the life lists;
+
+         - Provide summary statistics of the various life lists (not just a long list)
+         - Group lists into different categories (e.g. invasive, native, trees, shrubs etc)
+
+       - refining the species and observation pages
+
+         - have both be (safely) updatable, both from the original observation data source and via local Foam edits
+         - refine the observation data added to the page and how it is presented.
+         - figure out if the observation pages should include backlinks to species page (and if they should appear in the network graph)
+         - individual observation pages should use [[open-graph-per-page]]
+
 
 
 ## Purpose
@@ -80,40 +84,27 @@ Currently, this includes the generation of
 2. Species pages (e.g. [[australasian-grebe]], [[brachychiton-rupestris]], [[eastern-yellow-robin]]) including background information and summaries of all the observations.
 3. Observation pages (e.g. [[S191595567|observation]] of an Australian Ibis), but not typically viewed directly (yet).
 
-This is done via  
+## How it works
 
-- `importObservations.py` 
+Import observations from eBird and iNaturalist using `importObservations.py`. Each observation source has its own method for creating bubbles for
 
-  - generating life lists the first time, if empty (maybe)
-  - updating the actual life list within the `observations()` section for each of three life lists
-  - creating species pages if empty
-  - creating observation pages if empty, 
+- Individual observations - provides a summary of data from the external source.
 
-    - iNaturalist - will update observation data within `observation()` section if already existing
-    - eBird - will not update content
+    - iNaturalist (e.g. [[305696115]]) - will update observation data within `observation()` section if already existing
+    - eBird (e.g. [[S241378166]])- will not update content **TODO** allow eBird to support manual editing of observations
 
-- macro `observations` adding observation data for each species page
-  
+- Individual species (e.g. [[eastern-yellow-robin]]) - shows information for all observations (with most recent first) for each species for which there are observations. Currently using a macro. **TODO** move this into `importObservations.py`
 
-Future work
+Once all the observation data is imported, `importObservation.py` generates three life lists ([[bird-life-list]], [[plant-life-list]], [[other-fauna-life-list]]). These life lists include wrappers that define which part of the bubble `importObservations.py` will modify.
 
-- refining the life lists;
 
-    - Provide summary statistics of the various life lists (not just a long list)
-    - Group lists into different categories (e.g. invasive, native, trees, shrubs etc)
-
-- refining the species and observation pages
-
-    - have both be (safely) updatable, both from the original observation data source and via local Foam edits
-    - refine the observation data added to the page and how it is presented.
-    - figure out if the observation pages should include backlinks to species page (and if they should appear in the network graph)
-    - individual observation pages should use [[open-graph-per-page]]
 
 ## Usage
 
-??? note "A reminder for self"
+??? note "A reminder for self - how to do this"
 
     Included here only to help me remember how if I get out of the habit.
+
 
 1. Download latest observation data from external sources ([iNaturalist](https://www.inaturalist.org), [eBird](https://ebird.org)) into `~/memex_data`
 
@@ -123,127 +114,50 @@ Future work
 
     `python util/generators/importObservations.py`
 
-3. Edit and publish with Foam
+3. If required, edit and publish with Foam
 
     - Make additional edits using VsCode and Foam
     - Publish as normal
-
-### The weaver scripts
-
-The "weaver" scripts take the external data and weave into the Memex structure with two primary tasks
-
-1. Convert each observation into a bubble (single markdown file) which links with the [[bubbles-as-objects]] idea.
-
-    Observation bubbles are currently excluded from backlink generation and thus network graph.
-
-2. Update "index" markdown files as required, including
-
-    - individual species pages (e.g. [[acacia-salicina]]) grouping together all the observations of that species.
-    - Life lists (e.g. [[bird-life-list]], [[plant-life-list]], and [[other-fauna-life-list]]) grouping together plants and observations thereof (maybe), but also providing additional information about that species.
-    - regional lists (maybe) grouping together lists of plants 
 
 ## Conceptual Design
 
 Built on [[bubbles-as-objects]] practice.
 
-### Data entry and storage
 
-- Individual observations are represented by individual markdown files with front-matter (see [data design](#data-design) below)
-- Observations are generally stored in `docs/sense/observations` with sub-folders for different observation types e.g. `bird`, `insect`, `plant`, etc.
-- Observation creation has two methods
-  - Manual editing
-  - Import from external data sources (e.g. eBird and iNaturalist) via "converters" to transform original data into markdown files
-  - **TODO** Resolve if/how both manual editing and external data source import can co-exist (e.g. I want to add some annotation to an eBird observation) and/or an iNaturalist observation changes - how to update that?
-- Each observation type has its own index (`docs/sense/Observations/bird-observations/bird-observations.md`) in a folder into which Markdown files are created for each observation.
-    - **TODO** 
-    
-## Data design
-
-!!! warning "Major re-design looming"
-
-    What follows is very much an early exploration. Needs revisiting.
-
-    - Include more source observation data in the front matter
-    - Add open graph data to front matter
-    - Consider replacing macros for observations with Python updating 
-
-
-Each observation has a markdown file with following possible front matter fields that can be used for searching and filtering:
-
-- type: observation
-
-    All observations have this.
-- subject: [ <wikiLink-of-subject>, ... ]
-    Was originally `aka`. Specifies that this is an observation of a particular subject. e.g. a species of bird/plant, a individual plant, etc. 
-- observation-type: <established observation type> 
-    e.g. bird, insect, mammal, plant, fungi, etc
-- And misc others as required
-    - plant-type: [ native, exotic, weed, tree, shrub, groundcover, climber, aquatic, etc ] - only for plant observations
-  - region: <wood-duck-meadows-region> (as appropriate)
-
-Enabling macros like
-
-```markdown
-\{\{ observations( subject: "ficus-obliqua") \}\}
-\{\{ observationsIndex( observation-type: 'plant') \}\}
-\{\{ observations(region:'gatton-creek-frontage', observation-type: 'bird') \}\}
-```
-
-Real life requirements
+Requirements
 
 - [[bird-life-list]] 
 
     Display a list of all the bird observations I've made ` \{\{ observationsIndex( observation-type: 'bird') \}\} `
 
-    Perhaps the `observation-type` not only controls which observations are included, but also the display format?
+- Display content of all bird observations of Black Swans - e.g. [[black-swan]]
 
-- Display content of all bird observations of Black Swans
-
-    ` \{\{ observations( subject: 'black-swan') \}\} ` 
-
-- Display all list of trees that have been observed
+- **TODO** Display all list of trees (or other groupings) that have been observed
 
     ` \{\{ observationsIndex( observation-type: 'plant', plant-type: 'tree') \}\} `
 
-- Display list of all observations of ficus-obliqua
-
-    ` \{\{ observationsIndex( subject: 'ficus-obliqua') \}\} `
 
 
+## Completed work
 
+1. [x] Update importObservations.py to add table of observations to plant-life-list (as initial test case)
 
+    1. [x] Trying to save the updated file 
+        
+    2. [x] Will need (probably) to add link data to linkDefs (currently working because I'm manually saving the life list files after the Python code updates - Foam is updating linkDefs)
 
-## eBird importer
+2. [x] [[eastern-yellow-robin]] observation date orders are wonky (mix of iNaturalist and eBird)
 
-### [[life-list-generator]]
+    See [[fix-observation-reverse-date]]
 
-Existing practice 
+3. [x] Support updating of iNaturalist observation pages (e.g. as status changes)
 
-- Retrieves data from eBird CSV export
-- Makes some modifications to that data
-- Checks to see if there's (a) photo(s) matching an observation in a given folder
-    - Photos are added by `addBirdPhoto` script  
-- Generates a 
-  - life list and life list gallery as markdown files
-  - individual bird page if there are photos for that bird species
+    - iNaturalist observations can be updated, need to check existing observation markdowns and update as necessary 
+    - compare existing frontmatter with new and update as necessary from iNaturalist, don't update if frontmatter new
 
-### New practice
+4. [x] Add some statistics before the tables on the life lists
 
-- ebird csv file is stored outside the memex project
-- bird observations are stored as individual markdown files in `docs/sense/observations/bird-observations/`
-  - Each eBird observation is a separate markdown observation file
-    - metadata includes most of the eBird fields
-    - content (by default) includes some boiler plate text
-    - existing observation files are not updated - meaning user can manually add observations
-    - if there are photos these are included in the page (as per existing practice)
-- a new `ebirdToObservations.py` script is created to convert the eBird CSV file into individual observation markdown files
-- a new `iNaturalistToObservations.py` script is created to convert iNaturalist data into individual observation markdown files
-    - use the img URLs included in iNaturalist data
-- [[life-list-generator]] is modified to 
-    - work more explicitly as a [[computational-components]] - probably as macros
-    - retrieving the `type: observation` and `aka: bird` bubbles
-    - life list and life list gallery become macros to be embedded in relevant pages
-
+        - See [[observation-stats]]
 
 
 
@@ -261,9 +175,9 @@ Existing practice
 [brachychiton-rupestris]: ../sense/landscape-garden/plants/brachychiton-rupestris "Brachychiton rupestris (Queensland Bottle Tree)"
 [eastern-yellow-robin]: ../sense/birdwatching/bird-species/eastern-yellow-robin "Eastern Yellow Robin"
 [S191595567|observation]: ../sense/Observations/bird-observations/australianIbis/S191595567 "Australian Ibis (Threskiornis molucca) - 2024-03-21"
-[open-graph-per-page]: open-graph-per-page "Open graph per page"
+[305696115]: ../sense/Observations/bird-observations/easternYellowRobin/305696115 "Eastern Yellow Robin (Eopsaltria australis) - 10:19 AM Monday, 11 August 2025"
+[S241378166]: ../sense/Observations/bird-observations/easternYellowRobin/S241378166 "Eastern Yellow Robin (Eopsaltria australis) - 2025-05-23"
 [bubbles-as-objects]: bubbles-as-objects "Bubbles as objects"
-[acacia-salicina]: ../sense/landscape-garden/plants/acacia-salicina "Willow Acacia"
-[life-list-generator]: life-list-generator "Life list generator"
-[computational-components]: computational-components "Computational components"
+[black-swan]: ../sense/birdwatching/bird-species/black-swan "Black Swan"
+[fix-observation-reverse-date]: ../seek/journal/development/fix-observation-reverse-date "Fix observation reverse date"
 [//end]: # "Autogenerated link references"

@@ -12,8 +12,6 @@ tags:
 
     - iNaturalist observations need a "date" field to maintain consistency across sources
     - enable updating of observations
-    - first/last observation in life list stats using different formats
-
 
 ## Purpose
 

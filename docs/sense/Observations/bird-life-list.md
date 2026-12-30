@@ -10,32 +10,6 @@ A [life list](https://en.wikipedia.org/wiki/Life_list) is a list of all the spec
 
 I currently have three life lists: [[plant-life-list]], [[bird-life-list]] and [[other-fauna-life-list]].
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- observations() -->
 
 | Statistic | Value |
